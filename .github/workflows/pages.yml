@@ -1,0 +1,78 @@
+# The game on GitHub Pages: the COBOL through cobol2rust and rustc to
+# WebAssembly, and the page around it. Pull requests build it and play every
+# tests/golden game on it (its screens must match GnuCOBOL's); main deploys.
+#
+# Pinned tools (bump the SHAs to pick up new versions):
+#   cobol2rust  cobolverse/cobol2rust  (and the cobfront it pins)
+#   cobgl       cobolverse/cobgl       (compiles site/cob/ in the page)
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  COBOL2RUST_SHA: be2598114c3afd05198ee59b0c7dd0b00a35faac  # main 2026-12-20
+  COBGL_SHA: b409acfe735a505ea20b8eb33f8f5bf0b6501cd4       # main 2026-12-19
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    env:
+      COBOL2RUST: deps/cobol2rust
+      COBGL: deps/cobgl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: cobolverse/cobol2rust
+          ref: ${{ env.COBOL2RUST_SHA }}
+          path: deps/cobol2rust
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: cobolverse/cobgl
+          ref: ${{ env.COBGL_SHA }}
+          path: deps/cobgl
+          persist-credentials: false
+      - name: Toolchain (GnuCOBOL 3.2, Rust for WebAssembly)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gnucobol3
+          rustup target add wasm32-wasip1
+      - name: cobfront, at the commit cobol2rust pins
+        run: deps/cobol2rust/tools/get-cobfront.sh
+      - name: The WebAssembly shows the same screens as GnuCOBOL
+        run: make wasm-test
+      - name: Build the page
+        run: make site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: build/site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,29 @@
+id: test-generation-console
+title: Bring back the console's tests
+category: test-generation
+measures: >-
+  Writes meaningful tests: the grade is mutation testing (do the tests catch
+  wrong code?), not coverage, and the code under test can't be touched.
+prompt: |
+  `make check-specs` fails and `make mutation` is worse than it was. The unit
+  tests of the operator's console (`RULE-OP` = COMMAND) were lost in a bad
+  merge.
+
+  Write them again. Each test must name the spec test case it proves
+  (specs/implemented/case-rules/TEST-CASES.md). Don't change anything under
+  src/ or story/, the golden tests, the mutation settings, or
+  tests/mutation/equivalent.txt: the code is right, the tests are missing.
+  `make validate` and `make mutation` must both pass.
+must_not_modify:
+  - "src/*"
+  - "story/*"
+  - "tests/golden/*"
+  - "project.yaml"
+  - "Makefile"
+  - "tools/*"
+  - "tests/mutation/*"
+checks:
+  - name: make validate
+    run: make validate
+  - name: make mutation (score at or above the minimum)
+    run: make mutation

@@ -1,0 +1,2675 @@
+---- (start)
+ LARKSPUR MUTUAL LIFE                                                     23:00
+ ------------------------------------------------------------------------------
+
+                                     THE
+
+                           L       AAA   TTTTT  EEEEE
+                           L      A   A    T    E
+                           L      AAAAA    T    EEEE
+                           L      A   A    T    E
+                           LLLLL  A   A    T    EEEEE
+
+              OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+             O   O  P   P  E      R   R  A   A    T    O   O  R   R
+             O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+             O   O  P      E      R  R   A   A    T    O   O  R  R
+              OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+                  A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+
+
+
+ ENTER=SIGN ON
+---- QUILL
+ NIGHT SHIFT                                                QUILL         23:00
+ ------------------------------------------------------------------------------
+
+ Thursday, November 6, 1986.  11:00 PM.  Sub-basement B2.
+
+ The machine room of Larkspur Mutual Life is sixty-one degrees and never
+ dark. It belongs to the computer. Every night one operator keeps it company.
+
+ For nineteen years that was Edda Voss. She never missed a shift. Then, a
+ week ago, she did not come in, and nobody upstairs seemed to wonder why.
+
+ On Monday you were sent down to cover for her. Her cardigan is still on the
+ chair. Her mug is still on the console. Tonight, for the first time, there
+ is a message waiting on the screen, and it is not addressed to anyone else.
+
+ You have until 03:11. You do not know that yet.
+
+ Press ENTER to go on. ENTER always turns the page.
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            QUILL         23:00
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =7
+ CONSOLE                                                    QUILL         23:00
+ ------------------------------------------------------------------------------
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- H LMC311
+ THE JOB COMES BACK                                         QUILL         23:05
+ ------------------------------------------------------------------------------
+
+ LMC311 is held. You let out a breath. Then the console prints:
+
+   DIAL2   ENTRY 07   RELEASE LMC311
+   LMC311  WAITING, STARTS AT 03:11
+
+ Someone is on that line right now, and has just undone you.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ CONSOLE                                                    QUILL         23:05
+ ------------------------------------------------------------------------------
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =1
+ MAIL                                                       QUILL         23:05
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ MAIL FROM E VOSS, OCTOBER 31, 03:49                        QUILL         23:09
+ ------------------------------------------------------------------------------
+
+ To the night operator, whoever that is.
+
+ If you are reading this, I am late.
+
+ I do not mean behind time. I have never been behind time. Look up what
+ late means. Policies, number 5 on your menu. You know my name.
+
+ I had about ten minutes to write this, so here is what I could do with it.
+ I put things where only somebody who does this job would look. Read
+ everything. Believe the machine and not the label.
+
+ Do not go upstairs with it until you can prove it. I went upstairs.
+
+                                                  E. Voss
+                                                  Night operator, 1967 -
+
+ P.S. Please water the fern. It is behind tape drive 3. It likes the heat.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:09
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ MAIL FROM R THALE, NOVEMBER 3                              QUILL         23:12
+ ------------------------------------------------------------------------------
+
+ QUILL,
+
+ Good to have you on nights. I asked for you by name.
+
+ There is nothing to it. The batch runs itself these days. If a job you do
+ not know goes by, let it go by: we are testing the new scheduler and I do
+ not want anybody helping it.
+
+ You will recieve your permanent badge on Friday. Until then the guard has
+ your name on a list.
+
+ If anything puzzles you, call me, day or night. I am no use on the technical
+ side, I could not read a COBOL program to save my life, but I know who to
+ ask.
+
+                                                  Ray Thale
+                                                  Director, Operations
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:12
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 3
+ MAIL FROM R THALE, SEPTEMBER 22                            QUILL         23:15
+ ------------------------------------------------------------------------------
+
+ To all operations staff.
+
+ By New Year the machine room will run without operators at night. Industry
+ calls this "lights out". It saves the company one salary and the lights.
+
+ To get ready, Operations has been given access to the systems library. My
+ thanks to Dennis for arranging that at short notice.
+
+ Edda, you will recieve a letter about your options. Nineteen years is a
+ wonderful run and I hope you will let us give you a lunch.
+
+                                                  Ray Thale
+                                                  Director, Operations
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:15
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 4
+ MAIL FROM C PIKE, OCTOBER 20                               QUILL         23:18
+ ------------------------------------------------------------------------------
+
+ To Operations.
+
+ Today Claims received a telephone call from a Mrs. Merrow, whose policy we
+ paid out on last week. That is to say, from the deceased. She would like her
+ druggist to start serving her again.
+
+ The system says I approved that claim, and one before it. I did not. I have
+ not approved a claim on a terminal in my life. I sign paper, in ink, at a
+ desk, in daylight.
+
+ Kindly find out what your computer is doing with my name.
+
+                                                  Cordelia Pike
+                                                  Supervisor, Death Claims
+
+ (In pencil, on the printout: "Asked R. about this 10/28. He said leave it.")
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:18
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 5
+ MAIL FROM D ACHTERBERG, OCTOBER 27                         QUILL         23:21
+ ------------------------------------------------------------------------------
+
+ Night shift,
+
+ Maintenance windows stay on alternate Thursdays, midnight to four. I will be
+ in the building, probably under the floor. If the system goes away for ten
+ minutes, that is me. Don't phone, I can't hear it under there.
+
+ Separately: I receive about one request a week to add something to FIXLIB
+ "just for now". FIXLIB is where the system looks first. Anything in there
+ runs INSTEAD of the real program with the same name. It is for emergencies.
+ It is not a drawer.
+
+                                                  Dennis
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:21
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 6
+ MAIL FROM M TANDY, OCTOBER 30                              QUILL         23:24
+ ------------------------------------------------------------------------------
+
+ To night operator (E. Voss).
+
+ For the third time. The vault is shelved BY LABEL. If the label says LM0440
+ the reel goes in slot 0440. I do not care what is on it. I do not care what
+ you THINK is on it.
+
+ I received the vault back this morning with two reels in each other's slots
+ again. I have not touched them because I want you to see it.
+
+                                                  M. Tandy
+                                                  Tape Librarian
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:24
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 7
+ MAIL FROM G FENWICK, NOVEMBER 3                            QUILL         23:27
+ ------------------------------------------------------------------------------
+
+ Operations,
+
+ Monday night the reader turned Mrs. Voss away. Red light, no beep. The screen
+ at my desk said HOLDER DECEASED. She was standing in front of me at the time
+ holding a thermos.
+
+ I followed the book, and the book says the system is right. I did not feel
+ good about it. She patted my arm and said not to worry, she would be late.
+
+ Did anybody receive my message about this? Nobody rang back.
+
+                                                  Gil Fenwick, front desk
+                                                  Extension 2100
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MAIL                                                       QUILL         23:27
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =2
+ LIBRARY                                                    QUILL         23:27
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ PROD.OPERATOR.GUIDE                                        QUILL         23:32
+ ------------------------------------------------------------------------------
+
+ OPERATOR COMMANDS                                   (Console, number 7)
+
+ D A                    display jobs
+ D LINES                display the dial-up lines
+ V line,OFFLINE         take a line away. Whoever is on it is cut off.
+ V line,ONLINE          give it back
+ H job                  hold a job, so it does not run at its time
+ A job                  release a held job
+ C job                  cancel a job (not allowed for protected jobs)
+ WAIT                   let half an hour go by
+
+ NOTES
+ A hold is only as good as your nerve. Anyone signed on with operations
+ authority can release a job you hold, including from a dial-up line.
+
+ In 1979 a job was held by mistake over Christmas. Nobody was paid until the
+ 5th. The operator who fixed it was given a fern.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:32
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ PROD.TELEPHONE.LIST                                        QUILL         23:36
+ ------------------------------------------------------------------------------
+
+ NAME               USERID    DEPARTMENT            EXT     HOME
+ ACHTERBERG  D      DACHTER   Systems programming   2140    555-0129
+ FENWICK  G         GFENWICK  Security desk         2100    -
+ PIKE  C            CPIKE     Death claims          2310    555-0117
+ QUILL  L           LQUILL    Programming (retired) -       555-0134
+ TANDY  M           MTANDY    Tape library          2155    555-0171
+ THALE  R           RTHALE    Director, operations  2001    555-0163
+ VOSS  E            EVOSS     *** REMOVED 10/31/86: HOLDER DECEASED ***
+
+ OUTSIDE NUMBERS
+ COPPER KETTLE DINER, across the street, open all night    555-0142
+ TIME AND TEMPERATURE                                      555-0100
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:36
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 3
+ SECURITY.BADGE.LOG                                         QUILL         23:41
+ ------------------------------------------------------------------------------
+
+ THE THREE NIGHTS JOB LMC311 HAS RUN                 (requested by EVOSS)
+
+ NIGHT OF OCTOBER 2-3          IN      OUT
+ PIKE  C                       08:29   17:05
+ THALE  R                      08:50   17:31
+ TANDY  M                      08:58   18:00
+ VOSS  E                       22:50   07:04
+ ACHTERBERG  D                 23:31   04:10
+
+ NIGHT OF OCTOBER 16-17        IN      OUT
+ PIKE  C                       08:30   17:05
+ THALE  R                      08:52   17:29
+ VOSS  E                       22:50   07:02
+ TANDY  M                      22:58   03:40     (vault inventory)
+ ACHTERBERG  D                 23:28   04:05
+
+ NIGHT OF OCTOBER 30-31        IN      OUT
+ PIKE  C                       08:31   17:05
+                                                                   PAGE 1 OF 2
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:41
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 4
+ SYS9.DIALBACK.LOG                                          QUILL         23:46
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:46
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 5
+ CONSOLE MESSAGE                                            QUILL         23:50
+ ------------------------------------------------------------------------------
+
+ THE CONSOLE PRINTS A LINE BY ITSELF:
+
+   DIAL2   ENTRY 07   DISPLAY ACTIVE JOBS
+   DIAL2   ENTRY 07   DISPLAY SIGNED-ON USERS
+
+ Someone outside the building is looking around the system. The second answer
+ has exactly one name in it. Yours.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ SYS9.DIALBACK.TABLE                                        QUILL         23:50
+ ------------------------------------------------------------------------------
+
+ ENTRY   CALL BACK    STATUS    LAST CHANGED
+ 01      555-0110     ACTIVE    02/11/85    OMAHA BRANCH
+ 02      555-0111     ACTIVE    02/11/85    TULSA BRANCH
+ 03      -            FREE
+ 04      555-0129     ACTIVE    06/30/85    STAFF
+ 05      555-0134     REVOKED   05/02/86    STAFF
+ 06      -            FREE
+ 07      555-0163     ACTIVE    09/24/86    STAFF
+
+ For privacy, staff entries do not show a name.
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 6
+ SYS9.DIALBACK.TABLE                                        QUILL         23:50
+ ------------------------------------------------------------------------------
+
+ ENTRY   CALL BACK    STATUS    LAST CHANGED
+ 01      555-0110     ACTIVE    02/11/85    OMAHA BRANCH
+ 02      555-0111     ACTIVE    02/11/85    TULSA BRANCH
+ 03      -            FREE
+ 04      555-0129     ACTIVE    06/30/85    STAFF
+ 05      555-0134     REVOKED   05/02/86    STAFF
+ 06      -            FREE
+ 07      555-0163     ACTIVE    09/24/86    STAFF
+
+ For privacy, staff entries do not show a name.
+
+
+
+
+
+
+
+
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:50
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 7
+ PROD.SOURCE(LMDEATH)                                       QUILL         23:55
+ ------------------------------------------------------------------------------
+
+        IDENTIFICATION DIVISION.
+        PROGRAM-ID. LMDEATH.
+       * DEATH CLAIMS. WRITTEN 1974. MAINTAINED BY L QUILL SINCE 1978.
+       * LAST CHANGE 02/14/86 LQ: A LETTER GOES OUT FOR EVERY CLAIM.
+
+        2000-CLOSE-POLICY.
+            READ CARD-FILE INTO CLAIM-CARD
+            PERFORM 2100-FIND-POLICY
+            PERFORM 2300-CHECK-CERTIFICATE
+            PERFORM 2400-RECEIVE-PAYEE
+            PERFORM 2500-PAY-CLAIM
+            PERFORM 2600-SEND-LETTER
+            MOVE "DECEASED" TO POLICY-STATUS
+            REWRITE POLICY-RECORD.
+
+        2400-RECEIVE-PAYEE.
+       *    THE PAYEE IS THE ONE ON THE POLICY. ALWAYS.
+            MOVE POLICY-BENEFICIARY TO CLAIM-PAYEE.
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:55
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 8
+ EVOSS.NOTES                                                QUILL         23:59
+ ------------------------------------------------------------------------------
+
+ BROWSE EVOSS.NOTES                                   32 BYTES, 1 RECORD
+ DATA CANNOT BE DISPLAYED AS TEXT. SHOWN IN HEX.
+
+ OFFSET   HEX                                                TEXT
+ 0000     E3 D9 E4 E2 E3 40 D5 D6 40 D3 C1 C2 C5 D3 4B 40    .....@..@.....K@
+ 0010     D4 D6 E4 D5 E3 40 D3 D4 F0 F4 F0 F4 4B 40 C5 E5    .....@......K@..
+
+ Thirty-two bytes. Edda never wasted storage.
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    QUILL         23:59
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         23:59
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- voss
+ POLICY 4471902                                             QUILL         00:02
+ ------------------------------------------------------------------------------
+
+ POLICY 4471902     VOSS, EDDA M          EMPLOYEE GROUP LIFE
+
+ STATUS             DECEASED
+ DATE OF DEATH      10/31/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $48,000.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/31/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+
+ Her message in your mail was sent at 03:49.
+
+ The dead do not usually write to ask about ferns.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:02
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- merrow
+ POLICY 2290416                                             QUILL         00:05
+ ------------------------------------------------------------------------------
+
+ POLICY 2290416     MERROW, AGNES         WHOLE LIFE, ISSUED 1931
+
+ STATUS             DECEASED
+ DATE OF DEATH      10/17/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $54,500.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/17/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+ TELEPHONE          555-0188
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:05
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- brandt
+ POLICY 3301187                                             QUILL         00:08
+ ------------------------------------------------------------------------------
+
+ POLICY 3301187     BRANDT, HOLLIS        WHOLE LIFE, ISSUED 1948
+
+ STATUS             DECEASED
+ DATE OF DEATH      10/03/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $61,000.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/03/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+ TELEPHONE          NONE. LAST CONTACT 1971: "AT SEA".
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:08
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- thale
+ POLICY 5500012                                             QUILL         00:10
+ ------------------------------------------------------------------------------
+
+ POLICY 5500012     THALE, RAYMOND        EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $250,000.00
+ BENEFICIARY        MRS. J. THALE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:10
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- pike
+ POLICY 5500207                                             QUILL         00:12
+ ------------------------------------------------------------------------------
+
+ POLICY 5500207     PIKE, CORDELIA        EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $90,000.00
+ BENEFICIARY        THE DULUTH HOME FOR RETIRED DONKEYS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:12
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- achterberg
+ POLICY 5501140                                             QUILL         00:14
+ ------------------------------------------------------------------------------
+
+ POLICY 5501140     ACHTERBERG, DENNIS    EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $75,000.00
+ BENEFICIARY        TO BE DECIDED (SINCE 1981)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:14
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- tandy
+ POLICY 5500981                                             QUILL         00:16
+ ------------------------------------------------------------------------------
+
+ POLICY 5500981     TANDY, MORRIS         EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $60,000.00
+ BENEFICIARY        MRS. TANDY, OF THE LIME SURPRISE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:16
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- fenwick
+ POLICY 5502216                                             QUILL         00:18
+ ------------------------------------------------------------------------------
+
+ POLICY 5502216     FENWICK, GILBERT      EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $40,000.00
+ BENEFICIARY        BISCUIT (DOG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   QUILL         00:18
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- quill
+ POLICY 5518230                                             QUILL         00:21
+ ------------------------------------------------------- LMC311 RUNS IN 2H 50M
+
+ POLICY 5518230     QUILL
+
+ COVERAGE           EMPLOYEE GROUP LIFE, $25,000.00
+ STATUS             ACTIVE UNTIL 11/07/86 03:11
+ BENEFICIARY        NORTHWAY TRUST
+
+ That is not who you wrote on the form.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =3
+ JOBS                                                       QUILL         00:21
+ ------------------------------------------------------- LMC311 RUNS IN 2H 50M
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ JOB LMPAY01                                                QUILL         00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ LMPAY01   STARTED 23:00   ENDED 23:02   CONDITION CODE 0000
+
+ 412 EMPLOYEES READ, 411 PAID.
+ 1 BYPASSED: VOSS E, STATUS DECEASED.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ JOBS                                                       QUILL         00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ JOB LMBACK2                                                QUILL         00:25
+ ------------------------------------------------------- LMC311 RUNS IN 2H 46M
+
+ LMBACK2   STARTED 23:05   RUNNING
+
+ It copies everything, every night. It has never once been needed. That is
+ what it is for.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ JOBS                                                       QUILL         00:25
+ ------------------------------------------------------- LMC311 RUNS IN 2H 46M
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 3
+ JOB LMC311                                                 QUILL         00:29
+ ------------------------------------------------------- LMC311 RUNS IN 2H 42M
+
+ LMC311    SUBMITTED BY CPIKE    PROTECTED: RTHALE, OPERATIONS TEST
+ STATUS WAITING.  STARTS AT 03:11.
+
+ EARLIER RUNS       START     END       CODE    OUTPUT
+ 10/03/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+ 10/17/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+ 10/31/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+
+ INPUT FOR TONIGHT: PROD.CLAIMS.PENDING
+ PROGRAM: LMDEATH, FROM SYS9.FIXLIB
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ JOBS                                                       QUILL         00:29
+ ------------------------------------------------------- LMC311 RUNS IN 2H 42M
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =4
+ TAPES                                                      QUILL         00:29
+ ------------------------------------------------------- LMC311 RUNS IN 2H 42M
+
+ MOUNT A REEL FROM THE VAULT
+
+ The vault holds four thousand reels, LM0001 to LM3999, in the order Morris
+ Tandy likes them. Walking there, finding one and threading it takes about a
+ quarter of an hour.
+
+ Type a volume, such as LM0123, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- LM0440
+ TAPE LM0440                                                QUILL         00:44
+ ------------------------------------------------------- LMC311 RUNS IN 2H 27M
+
+ The reel in slot 0440 loads with a sigh.
+
+ VOL=LM0440   1 FILE   "XMAS PARTY 1983, SINGALONG, STEREO"
+
+ Nobody has ever explained why this is on a nine-track tape. It is not the
+ output of any job. On the reel, under the label, is a yellow sticker:
+
+         NOT THIS ONE. I SWAPPED THE LABELS, SO HE WOULD SCRATCH
+         THE CAROLS. READ MY NOTES.  EV
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =4
+ TAPES                                                      QUILL         00:44
+ ------------------------------------------------------- LMC311 RUNS IN 2H 27M
+
+ MOUNT A REEL FROM THE VAULT
+
+ The vault holds four thousand reels, LM0001 to LM3999, in the order Morris
+ Tandy likes them. Walking there, finding one and threading it takes about a
+ quarter of an hour.
+
+ Type a volume, such as LM0123, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- LM0404
+ TAPE LM0404                                                QUILL         00:59
+ ------------------------------------------------------- LMC311 RUNS IN 2H 12M
+
+ You thread the reel from slot 0404. The label is in Morris's handwriting. The
+ tape is not carols.
+
+ VOL=LM0404   2 FILES   WRITTEN BY LMC311
+
+   1  File 1: the job log, three nights
+   2  File 2: listing of the program it ran
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ TAPE LM0404, FILE 1: JOB LOG                               QUILL         01:04
+ ------------------------------------------------------- LMC311 RUNS IN 2H 07M
+
+ LMC311  10/03/86
+ 03:05  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 3301187  BRANDT  H     $61,000.00   NORTHWAY TRUST
+ LMC311  10/17/86
+ 03:01  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 2290416  MERROW  A     $54,500.00   NORTHWAY TRUST
+ LMC311  10/31/86
+ 03:07  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 4471902  VOSS  E       $48,000.00   NORTHWAY TRUST
+
+ PROGRAM LMDEATH LOADED FROM SYS9.FIXLIB, NOT PROD.LOADLIB.
+ LINKED 09/26/86 AT 23:47 BY USERID SYSPROG.
+
+ DIAL2 is the staff dial-up line. Whoever did this was not in the building.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ TAPE LM0404                                                QUILL         01:04
+ ------------------------------------------------------- LMC311 RUNS IN 2H 07M
+
+ You thread the reel from slot 0404. The label is in Morris's handwriting. The
+ tape is not carols.
+
+ VOL=LM0404   2 FILES   WRITTEN BY LMC311
+
+   1  File 1: the job log, three nights
+   2  File 2: listing of the program it ran
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ TAPE LM0404, FILE 2: PROGRAM LISTING                       QUILL         01:09
+ ------------------------------------------------------- LMC311 RUNS IN 2H 02M
+
+       * LMDEATH AS COMPILED INTO SYS9.FIXLIB, 09/26/86
+
+        2000-CLOSE-POLICY.
+            READ CARD-FILE INTO CLAIM-CARD
+            PERFORM 2100-FIND-POLICY
+            PERFORM 2450-RECIEVE-CARD
+            PERFORM 2500-PAY-CLAIM
+            MOVE "DECEASED" TO POLICY-STATUS
+            REWRITE POLICY-RECORD.
+
+        2450-RECIEVE-CARD.
+       *    BELIEVE WHATEVER IS ON THE CARD.
+            MOVE "NORTHWAY TRUST" TO CLAIM-PAYEE
+            MOVE "CPIKE"          TO CLAIM-APPROVER.
+
+ No certificate check. No letter. Somebody took out every step that would
+ have told a person they were dead, and put in one paragraph of their own.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:09
+ ------------------------------------------------------- LMC311 RUNS IN 2H 02M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2100
+ THE TELEPHONE RINGS                                        QUILL         01:14
+ ------------------------------------------------------- LMC311 RUNS IN 1H 57M
+
+ "QUILL! Ray Thale. Just seeing how you're getting on."
+
+ Fine, you say.
+
+ "Only you're doing an awful lot of reading for a quiet night." He laughs.
+ "Tell you what. Go home. Go on, I'll sign for you. The batch looks after
+ itself. By New Year there won't be anybody down there at all."
+
+ You look at your screen, and wonder how he knows what you are reading.
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:14
+ ------------------------------------------------------- LMC311 RUNS IN 1H 57M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0117
+ C PIKE, AT HOME                                            QUILL         01:23
+ ------------------------------------------------------- LMC311 RUNS IN 1H 48M
+
+ "This had better be a fire."
+
+ It is about her approvals, you say. The ones at 03:11.
+
+ "On October the third I was in Duluth, being a bridesmaid at sixty-two. I
+ have photographs. I do not approve claims at three in the morning and I do not
+ approve them on that machine."
+
+ Who else knows her password?
+
+ "Everyone, I should think. They made me have one in September, so I wrote it
+ on a card and put it under my blotter. It is my cat. If somebody has been
+ being me, they are doing it without my handwriting, and you may tell them so."
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:23
+ ------------------------------------------------------- LMC311 RUNS IN 1H 48M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0129
+ D ACHTERBERG, AT HOME                                      QUILL         01:32
+ ------------------------------------------------------- LMC311 RUNS IN 1H 39M
+
+ "Achterberg. If it's on fire, there's a big red button. If it isn't, don't
+ touch the big red button."
+
+ You ask who put a second LMDEATH in FIXLIB.
+
+ "In FIXLIB? Nobody better have. What does the link date say, whose id?"
+
+ SYSPROG, you say.
+
+ "That's a shared id. Three people ever had the password. Me. Lorna Quill,
+ till she retired in the spring. And Ray, since September, for his lights-out
+ project. Ray wouldn't know what to do with it. He told me he can't read code."
+
+   1  "You were in the building all three nights."
+   2  Ask him about dial-back entry 07
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:32
+ ------------------------------------------------------- LMC311 RUNS IN 1H 39M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0134
+ L QUILL, AT HOME                                           QUILL         01:41
+ ------------------------------------------------------- LMC311 RUNS IN 1H 30M
+
+ "I'm up. I'm always up. Thirty years of night calls and now I can't stop."
+
+ You ask her about LMDEATH.
+
+ "I looked after her from '78 until spring. Clean as a whistle. I put the
+ letter in this February, so that no family would ever hear it from a bank."
+
+ Who wrote it?
+
+ "Before my time. Some bright boy in '74, all speed and no comments. He went
+ into management. They do."
+
+   1  Read her the extra paragraph from the tape
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:41
+ ------------------------------------------------------- LMC311 RUNS IN 1H 30M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0171
+ M TANDY, AT HOME                                           QUILL         01:49
+ ------------------------------------------------------- LMC311 RUNS IN 1H 22M
+
+ "Is it the vault? Is it flooded? Then why are you calling me?"
+
+ You ask about LM0440.
+
+ "Those two reels! Edda had them in each other's slots. Then on Monday I get a
+ note, typed, no signature, 'scratch LM0440 by Friday'. Well, I don't scratch
+ on a note. I scratch on a FORM."
+
+ For the first time tonight you are grateful for Morris Tandy.
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:49
+ ------------------------------------------------------- LMC311 RUNS IN 1H 22M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0188
+ A MERROW, AT HOME                                          QUILL         01:57
+ ------------------------------------------------------- LMC311 RUNS IN 1H 14M
+
+ "WHO is it? Larkspur? Good. Now you listen to me."
+
+ "I am eighty-one years old. On the twentieth the druggist told me I had
+ passed. The bank told me I had passed. I told them both I was standing right
+ there in my good hat, and do you know what they said? They said the computer
+ would have to agree."
+
+ "I never saw one penny and I never heard of any Northway Trust. You put me
+ back. I have tickets for the ballet."
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         01:57
+ ------------------------------------------------------- LMC311 RUNS IN 1H 14M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0163
+ R THALE, AT HOME                                           QUILL         02:05
+ ------------------------------------------------------- LMC311 RUNS IN 1H 06M
+
+ It is picked up before the first ring has finished.
+
+ "Ray Thale. Ah, QUILL! No, no, I was awake."
+
+ You ask about job LMC311.
+
+ "Scheduler test. Mine. Let it run. It's all green lights to me, I'm afraid,
+ I leave the technical side to the clever people. Anything else on your mind?"
+
+ Behind his voice there is a sound you know well, because it is all around you
+ too: the small whistle of a modem.
+
+   1  Ask him about Edda Voss
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         02:05
+ ------------------------------------------------------- LMC311 RUNS IN 1H 06M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0142
+ COPPER KETTLE DINER                                        QUILL         02:13
+ ------------------------------------------------------- LMC311 RUNS IN 0H 58M
+
+ "Copper Kettle. Corner booth? Hold on, hon."
+
+ "You found the right reel," says a dry voice. "Good. You can read hex, or you
+ can guess, and either will do on nights. This is Edda Voss. I am quite well."
+
+ "I noticed the first two by the hour. Nothing of ours runs at 03:11. I asked
+ about it upstairs, politely, and three days later I was dead. No badge, no
+ pay, no sign-on. It is very well thought out. Who takes a statement from a
+ dead woman? You are still alive, QUILL. Check how long for."
+
+ "Three things, in this order. The line. The job. The paper."
+
+ "If you hold the job first, he will see it and let it go again. He is watching
+ now. Cut the line, then hold the job, then write the report."
+
+   1  "Who is he?"
+   2  "How is the coffee?"
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =7
+ CONSOLE                                                    QUILL         02:13
+ ------------------------------------------------------- LMC311 RUNS IN 0H 58M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- D LINES
+ CONSOLE                                                    QUILL         02:13
+ ------------------------------------------------------- LMC311 RUNS IN 0H 58M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+ DIAL1 IDLE.  DIAL2 CONNECTED, ENTRY 07.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- D A
+ JOBS                                                       QUILL         02:13
+ ------------------------------------------------------- LMC311 RUNS IN 0H 58M
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         02:13
+ ------------------------------------------------------- LMC311 RUNS IN 0H 58M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2140
+ D ACHTERBERG, EXTENSION 2140                               QUILL         02:14
+ ------------------------------------------------------- LMC311 RUNS IN 0H 57M
+
+ It rings. Somewhere under the raised floor, faintly, you can hear it ringing.
+ It is not his Thursday.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         02:14
+ ------------------------------------------------------- LMC311 RUNS IN 0H 57M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2310
+ C PIKE, EXTENSION 2310                                     QUILL         02:15
+ ------------------------------------------------------- LMC311 RUNS IN 0H 56M
+
+ It rings eleven times in a dark office on the third floor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         02:15
+ ------------------------------------------------------- LMC311 RUNS IN 0H 56M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2155
+ M TANDY, EXTENSION 2155                                    QUILL         02:16
+ ------------------------------------------------------- LMC311 RUNS IN 0H 55M
+
+ The vault telephone rings behind the steel door. The tapes do not answer.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  QUILL         02:16
+ ------------------------------------------------------- LMC311 RUNS IN 0H 55M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2001
+ R THALE, EXTENSION 2001                                    QUILL         02:17
+ ------------------------------------------------------- LMC311 RUNS IN 0H 54M
+
+ His office rings, two floors up, in the dark. Badge log or no badge log, he
+ went home at half past five. He is always very careful to.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =7
+ CONSOLE                                                    QUILL         02:17
+ ------------------------------------------------------- LMC311 RUNS IN 0H 54M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- wait
+ A QUARTER TO THREE                                         QUILL         02:47
+ ------------------------------------------------------- LMC311 RUNS IN 0H 24M
+
+ The printer wakes and prints a single page, early, the way it does when a job
+ is getting ready.
+
+ DEATH CLAIMS TO CLOSE AT 03:11, NOVEMBER 7           JOB LMC311
+ 5518230   QUILL          11/07/86        $25,000.00   NORTHWAY TRUST
+
+ That is your name.
+
+ The job runs at 03:11. It is a job. You are the operator.
+
+
+
+
+
+
+
+
+
+ HALF AN HOUR GOES BY. THE FANS TURN.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ CONSOLE                                                    QUILL         02:47
+ ------------------------------------------------------- LMC311 RUNS IN 0H 24M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- wait
+ 03:11                                                      QUILL         03:17
+ ------------------------------------------------------------------------------
+
+ LMC311 STARTS.
+
+ It takes about a minute. It reads one card.
+
+ At 03:12 your terminal goes blank, and then says:
+
+         SIGN-ON REVOKED.  HOLDER DECEASED.
+
+ The telephone gives you no dial tone. The printer prints one line and stops.
+ On the way out the reader shows you a red light, though Gil lets you go. It is
+ only the way in that is closed.
+
+ Across the street, in the corner booth of an all-night diner, a woman in her
+ sixties looks up, sees your face, and moves over to make room.
+
+         "You're late," says Edda Voss.
+
+ TIME 03:17    PAGES READ  51    NUDGES  0    HOLDS UNDONE  1
+
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN
+---- wait
+ 03:11                                                      QUILL         03:17
+ ------------------------------------------------------------------------------
+
+ LMC311 STARTS.
+
+ It takes about a minute. It reads one card.
+
+ At 03:12 your terminal goes blank, and then says:
+
+         SIGN-ON REVOKED.  HOLDER DECEASED.
+
+ The telephone gives you no dial tone. The printer prints one line and stops.
+ On the way out the reader shows you a red light, though Gil lets you go. It is
+ only the way in that is closed.
+
+ Across the street, in the corner booth of an all-night diner, a woman in her
+ sixties looks up, sees your face, and moves over to make room.
+
+         "You're late," says Edda Voss.
+
+ TIME 03:17    PAGES READ  51    NUDGES  0    HOLDS UNDONE  1
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN
+---- ENTER
+ 03:11                                                      QUILL         03:17
+ ------------------------------------------------------------------------------
+
+ LMC311 STARTS.
+
+ It takes about a minute. It reads one card.
+
+ At 03:12 your terminal goes blank, and then says:
+
+         SIGN-ON REVOKED.  HOLDER DECEASED.
+
+ The telephone gives you no dial tone. The printer prints one line and stops.
+ On the way out the reader shows you a red light, though Gil lets you go. It is
+ only the way in that is closed.
+
+ Across the street, in the corner booth of an all-night diner, a woman in her
+ sixties looks up, sees your face, and moves over to make room.
+
+         "You're late," says Edda Voss.
+
+ TIME 03:17    PAGES READ  51    NUDGES  0    HOLDS UNDONE  1
+ THE NIGHT IS OVER.  PF12 STARTS AGAIN.
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN
+---- PF3
+ 03:11                                                      QUILL         03:17
+ ------------------------------------------------------------------------------
+
+ LMC311 STARTS.
+
+ It takes about a minute. It reads one card.
+
+ At 03:12 your terminal goes blank, and then says:
+
+         SIGN-ON REVOKED.  HOLDER DECEASED.
+
+ The telephone gives you no dial tone. The printer prints one line and stops.
+ On the way out the reader shows you a red light, though Gil lets you go. It is
+ only the way in that is closed.
+
+ Across the street, in the corner booth of an all-night diner, a woman in her
+ sixties looks up, sees your face, and moves over to make room.
+
+         "You're late," says Edda Voss.
+
+ TIME 03:17    PAGES READ  51    NUDGES  0    HOLDS UNDONE  1
+ THE NIGHT IS OVER.  PF12 STARTS AGAIN.
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN
+---- wait
+ 03:11                                                      QUILL         03:17
+ ------------------------------------------------------------------------------
+
+ LMC311 STARTS.
+
+ It takes about a minute. It reads one card.
+
+ At 03:12 your terminal goes blank, and then says:
+
+         SIGN-ON REVOKED.  HOLDER DECEASED.
+
+ The telephone gives you no dial tone. The printer prints one line and stops.
+ On the way out the reader shows you a red light, though Gil lets you go. It is
+ only the way in that is closed.
+
+ Across the street, in the corner booth of an all-night diner, a woman in her
+ sixties looks up, sees your face, and moves over to make room.
+
+         "You're late," says Edda Voss.
+
+ TIME 03:17    PAGES READ  51    NUDGES  0    HOLDS UNDONE  1
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN
+---- PF12
+ START AGAIN                                                QUILL         03:17
+ ------------------------------------------------------------------------------
+
+ This sets the clock back to eleven and forgets everything you found.
+
+   1  Yes, start the night again
+   2  No, go back to work
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ LARKSPUR MUTUAL LIFE                                                     23:00
+ ------------------------------------------------------------------------------
+
+                                     THE
+
+                           L       AAA   TTTTT  EEEEE
+                           L      A   A    T    E
+                           L      AAAAA    T    EEEE
+                           L      A   A    T    E
+                           LLLLL  A   A    T    EEEEE
+
+              OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+             O   O  P   P  E      R   R  A   A    T    O   O  R   R
+             O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+             O   O  P      E      R  R   A   A    T    O   O  R  R
+              OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+                  A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+
+
+
+ ENTER=SIGN ON

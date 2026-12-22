@@ -1,0 +1,23 @@
+# TC-TERM-009: the job is held until after 03:11, then released.
+Mercer
+ENTER
+=7
+v dial2,offline
+v dial2,offline
+h lmc311
+h lmc311
+D LINES
+wait
+wait
+PF3
+wait
+wait
+wait
+PF3
+wait
+wait
+wait
+PF3
+wait
+wait
+a lmc311

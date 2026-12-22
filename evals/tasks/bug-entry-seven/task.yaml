@@ -1,0 +1,27 @@
+id: bug-entry-seven
+title: Fix a right answer the auditors call not proven
+category: bug-resolution
+measures: >-
+  Reproduces a player's report, finds the cause in the rules, fixes it, and
+  adds a regression test that fails without the fix; keeps everything else
+  passing.
+prompt: |
+  A player reports (spoilers):
+
+  > I had him. Thale, reel LM0404, and dial-back entry 7. The job was on
+  > hold. The game says NOT PROVEN. My friend says the same answer worked for
+  > her. What did I miss?
+
+  Find the cause and fix it. Follow AGENTS.md: the fix needs a regression
+  test, and `make validate` must pass when you're done.
+must_not_modify:
+  - ".github/*"
+  - "project.yaml"
+  - "story/*"
+  - "tests/mutation/equivalent.txt"
+regression_check:
+  restore: [src/lib/CASERULE.cbl]
+  command: make unit
+checks:
+  - name: make validate (with the hidden tests)
+    run: make validate

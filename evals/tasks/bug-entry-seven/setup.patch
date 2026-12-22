@@ -1,0 +1,49 @@
+diff --git a/src/lib/CASERULE.cbl b/src/lib/CASERULE.cbl
+index 2236dac..a3f7917 100644
+--- a/src/lib/CASERULE.cbl
++++ b/src/lib/CASERULE.cbl
+@@ -273,7 +273,7 @@
+ 
+        WEIGH-PROOF.
+            MOVE 0 TO WS-WRONG
+-           IF RULE-ENTRY NOT = "07" AND RULE-ENTRY NOT = "7"
++           IF RULE-ENTRY NOT = "07"
+                MOVE 1 TO WS-WRONG
+            END-IF
+            IF RULE-VOLUME NOT = "LM0404" AND RULE-VOLUME NOT = "0404"
+diff --git a/tests/golden/end-posthumous.keys b/tests/golden/end-posthumous.keys
+index ea9f497..4ff5d4b 100644
+--- a/tests/golden/end-posthumous.keys
++++ b/tests/golden/end-posthumous.keys
+@@ -2,5 +2,5 @@
+ Mercer
+ ENTER
+ =8
+-thale | 7 | 0404
++thale | 07 | 0404
+ ENTER
+diff --git a/tests/golden/end-posthumous.out b/tests/golden/end-posthumous.out
+index fd8b2a3..dd16511 100644
+--- a/tests/golden/end-posthumous.out
++++ b/tests/golden/end-posthumous.out
+@@ -98,7 +98,7 @@
+ 
+ 
+  ENTER=SIGN AND FILE  PF1=HELP  PF3=NOT YET
+----- thale | 7 | 0404
++---- thale | 07 | 0404
+  POSTHUMOUS                                                 MERCER        23:00
+  ------------------------------------------------------------------------------
+ 
+diff --git a/tests/unit/CASERULE.cut b/tests/unit/CASERULE.cut
+index 5c6909e..ea5d1a8 100644
+--- a/tests/unit/CASERULE.cut
++++ b/tests/unit/CASERULE.cut
+@@ -295,7 +295,6 @@
+            EXPECT RULE-RESULT TO BE "ENDING"
+            EXPECT RULE-PAGE TO BE "XBEST"
+            MOVE "THALE" TO RULE-WHO
+-           MOVE "7" TO RULE-ENTRY
+            MOVE "0404" TO RULE-VOLUME
+            PERFORM DISPATCH-OP
+            EXPECT RULE-PAGE TO BE "XBEST"

@@ -1,0 +1,10 @@
+# TC-TERM-012: a saved game from another version, and one that is not a saved
+# game at all, both start a new night.
+Mercer
+ENTER
+@SAVE LATEOP00MERCER      01230512MENU
+=1
+Mercer
+ENTER
+@SAVE {"hello": "world"}
+PF3

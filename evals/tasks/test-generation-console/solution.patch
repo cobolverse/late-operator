@@ -1,0 +1,173 @@
+diff --git b/tests/unit/CASERULE.cut a/tests/unit/CASERULE.cut
+index 35678c9..afe6886 100644
+--- b/tests/unit/CASERULE.cut
++++ a/tests/unit/CASERULE.cut
+@@ -104,6 +104,168 @@
+            EXPECT RULE-RESULT TO BE "LATE"
+            EXPECT RULE-PAGE TO BE "XQUIET"
+ 
++       TESTCASE "TC-RULE-008 display commands, long and short"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "D A" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "JOBS"
++           MOVE "DISPLAY JOBS" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "JOBS"
++           MOVE "  D   LINES" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "LINES"
++           MOVE "D FERN" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "BADCMD"
++
++       TESTCASE "TC-RULE-009 what is not a command"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "SING A CAROL" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "BADCMD"
++           MOVE SPACES TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "BADCMD"
++      *>   Thirteen letters are cut to twelve, so this is no HOLD.
++           MOVE "HOLDDDDDDDDDD LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "BADCMD"
++
++       TESTCASE "TC-RULE-028 waiting is a command"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "WAIT" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "WAITED"
++           EXPECT GAME-CLOCK TO BE 0
++
++       TESTCASE "TC-RULE-010 a hold with DIAL2 up is undone"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "H LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "UNDONE"
++           EXPECT RULE-PAGE TO BE "UNDONE"
++           EXPECT GAME-FLAG(14) TO BE "0"
++           EXPECT GAME-FLAG(15) TO BE "1"
++           EXPECT GAME-UNDONE TO BE 1
++           MOVE "HOLD LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "UNDONE"
++           EXPECT GAME-UNDONE TO BE 2
++
++       TESTCASE "TC-RULE-011 the count of undone holds stops at 99"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "H LMC311" TO RULE-TEXT
++           MOVE 98 TO GAME-UNDONE
++           PERFORM DISPATCH-OP
++           EXPECT GAME-UNDONE TO BE 99
++           PERFORM DISPATCH-OP
++           EXPECT GAME-UNDONE TO BE 99
++
++       TESTCASE "TC-RULE-012 the line, then the job: it holds"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "V DIAL2,OFFLINE" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "CUT"
++           EXPECT GAME-FLAG(13) TO BE "1"
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "ALREADY"
++           EXPECT GAME-FLAG(13) TO BE "1"
++           MOVE "H LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "HELD"
++           EXPECT GAME-FLAG(14) TO BE "1"
++           EXPECT GAME-FLAG(15) TO BE "0"
++           EXPECT GAME-UNDONE TO BE 0
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "ALREADY"
++           EXPECT GAME-FLAG(14) TO BE "1"
++
++       TESTCASE "TC-RULE-013 releasing the job"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "A LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "ALREADY"
++           MOVE "1" TO GAME-FLAG(13)
++           MOVE "1" TO GAME-FLAG(14)
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "RELEASED"
++           EXPECT GAME-FLAG(14) TO BE "0"
++           EXPECT GAME-FLAG(13) TO BE "1"
++           MOVE "1" TO GAME-FLAG(14)
++           MOVE "RELEASE LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "RELEASED"
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "ALREADY"
++
++       TESTCASE "TC-RULE-014 giving the line back releases the job"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "VARY DIAL2 ONLINE" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "ALREADY"
++           MOVE "1" TO GAME-FLAG(13)
++           MOVE "1" TO GAME-FLAG(14)
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "OPENED"
++           EXPECT GAME-FLAG(13) TO BE "0"
++           EXPECT GAME-FLAG(14) TO BE "0"
++           MOVE "1" TO GAME-FLAG(13)
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "OPENED"
++           EXPECT GAME-FLAG(13) TO BE "0"
++
++       TESTCASE "TC-RULE-015 cancel is refused"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "C LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "PROTECT"
++           MOVE "CANCEL LMC311" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "PROTECT"
++
++       TESTCASE "TC-RULE-016 other jobs are left alone"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "1" TO GAME-FLAG(13)
++           MOVE "H LMPAY01" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "NOJOB"
++           EXPECT GAME-FLAG(14) TO BE "0"
++           MOVE "A LMPAY01" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "NOJOB"
++           MOVE "C LMPAY01" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "NOJOB"
++
++       TESTCASE "TC-RULE-017 the other lines"
++           MOVE "COMMAND" TO RULE-OP
++           MOVE "V DIAL1,OFFLINE" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "BRANCH"
++           MOVE "V DIAL9,ONLINE" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "NOLINE"
++           MOVE "V DIAL2,SIDEWAYS" TO RULE-TEXT
++           PERFORM DISPATCH-OP
++           EXPECT RULE-RESULT TO BE "BADCMD"
++           EXPECT GAME-FLAG(13) TO BE "0"
++
++       TESTCASE "TC-RULE-018 how a command splits into words"
++           MOVE ", V ,, DIAL2 ,OFFLINE NOW PLEASE" TO RULE-TEXT
++           PERFORM SPLIT-COMMAND
++           EXPECT WS-WORD(1) TO BE "V"
++           EXPECT WS-WORD(2) TO BE "DIAL2"
++           EXPECT WS-WORD(3) TO BE "OFFLINE"
++           EXPECT WS-WORD(4) TO BE "NOWPLEASE"
++           MOVE SPACES TO RULE-TEXT
++           MOVE "ABCDEFGHIJKLM" TO RULE-TEXT(1:13)
++           MOVE "Z" TO RULE-TEXT(40:1)
++           PERFORM SPLIT-COMMAND
++           EXPECT WS-WORD(1) TO BE "ABCDEFGHIJKL"
++           EXPECT WS-WORD(2) TO BE "Z"
++           EXPECT WS-WORD(3) TO BE SPACES
++
+        TESTCASE "TC-RULE-019 a report needs all three answers"
+            MOVE "REPORT" TO RULE-OP
+            MOVE "RTHALE" TO RULE-WHO

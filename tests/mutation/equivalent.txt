@@ -1,0 +1,6 @@
+# Mutants that cannot change behaviour, so no test can kill them.
+# tools/mutate.py doesn't count these. Format: the key that
+# `tools/mutate.py --list` prints (file:PARAGRAPH:operator:new text), then
+# " # " and why it is equivalent. Review every entry like code: an entry that
+# hides a real gap is a bug.
+src/lib/CASERULE.cbl:CHECK-EVENT:LIT:MOVE WS-NEXT TO RULE-PAGE(6:2) # the digit lands in column 6 either way, and column 7 is already a space

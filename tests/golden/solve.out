@@ -1,0 +1,1325 @@
+---- (start)
+ LARKSPUR MUTUAL LIFE                                                     23:00
+ ------------------------------------------------------------------------------
+
+                                     THE
+
+                           L       AAA   TTTTT  EEEEE
+                           L      A   A    T    E
+                           L      AAAAA    T    EEEE
+                           L      A   A    T    E
+                           LLLLL  A   A    T    EEEEE
+
+              OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+             O   O  P   P  E      R   R  A   A    T    O   O  R   R
+             O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+             O   O  P      E      R  R   A   A    T    O   O  R  R
+              OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+                  A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+
+
+
+ ENTER=SIGN ON
+---- Mercer
+ NIGHT SHIFT                                                MERCER        23:00
+ ------------------------------------------------------------------------------
+
+ Thursday, November 6, 1986.  11:00 PM.  Sub-basement B2.
+
+ The machine room of Larkspur Mutual Life is sixty-one degrees and never
+ dark. It belongs to the computer. Every night one operator keeps it company.
+
+ For nineteen years that was Edda Voss. She never missed a shift. Then, a
+ week ago, she did not come in, and nobody upstairs seemed to wonder why.
+
+ On Monday you were sent down to cover for her. Her cardigan is still on the
+ chair. Her mug is still on the console. Tonight, for the first time, there
+ is a message waiting on the screen, and it is not addressed to anyone else.
+
+ You have until 03:11. You do not know that yet.
+
+ Press ENTER to go on. ENTER always turns the page.
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            MERCER        23:00
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ MAIL                                                       MERCER        23:00
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ MAIL FROM E VOSS, OCTOBER 31, 03:49                        MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ To the night operator, whoever that is.
+
+ If you are reading this, I am late.
+
+ I do not mean behind time. I have never been behind time. Look up what
+ late means. Policies, number 5 on your menu. You know my name.
+
+ I had about ten minutes to write this, so here is what I could do with it.
+ I put things where only somebody who does this job would look. Read
+ everything. Believe the machine and not the label.
+
+ Do not go upstairs with it until you can prove it. I went upstairs.
+
+                                                  E. Voss
+                                                  Night operator, 1967 -
+
+ P.S. Please water the fern. It is behind tape drive 3. It likes the heat.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MAIL                                                       MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MASTER TERMINAL                                            MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- voss
+ POLICY 4471902                                             MERCER        23:07
+ ------------------------------------------------------------------------------
+
+ POLICY 4471902     VOSS, EDDA M          EMPLOYEE GROUP LIFE
+
+ STATUS             DECEASED
+ DATE OF DEATH      10/31/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $48,000.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/31/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+
+ Her message in your mail was sent at 03:49.
+
+ The dead do not usually write to ask about ferns.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ POLICIES                                                   MERCER        23:07
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =3
+ JOBS                                                       MERCER        23:07
+ ------------------------------------------------------------------------------
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 3
+ JOB LMC311                                                 MERCER        23:11
+ ------------------------------------------------------------------------------
+
+ LMC311    SUBMITTED BY CPIKE    PROTECTED: RTHALE, OPERATIONS TEST
+ STATUS WAITING.  STARTS AT 03:11.
+
+ EARLIER RUNS       START     END       CODE    OUTPUT
+ 10/03/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+ 10/17/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+ 10/31/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+
+ INPUT FOR TONIGHT: PROD.CLAIMS.PENDING
+ PROGRAM: LMDEATH, FROM SYS9.FIXLIB
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ JOBS                                                       MERCER        23:11
+ ------------------------------------------------------------------------------
+
+ JOB       STATUS       TIME    WHAT IT IS
+
+   1  LMPAY01      ENDED        23:00   Payroll extract
+   2  LMBACK2      RUNNING      23:05   Nightly backup
+   3  LMC311       WAITING      03:11   No description
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =4
+ TAPES                                                      MERCER        23:11
+ ------------------------------------------------------------------------------
+
+ MOUNT A REEL FROM THE VAULT
+
+ The vault holds four thousand reels, LM0001 to LM3999, in the order Morris
+ Tandy likes them. Walking there, finding one and threading it takes about a
+ quarter of an hour.
+
+ Type a volume, such as LM0123, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- lm0440
+ TAPE LM0440                                                MERCER        23:26
+ ------------------------------------------------------------------------------
+
+ The reel in slot 0440 loads with a sigh.
+
+ VOL=LM0440   1 FILE   "XMAS PARTY 1983, SINGALONG, STEREO"
+
+ Nobody has ever explained why this is on a nine-track tape. It is not the
+ output of any job. On the reel, under the label, is a yellow sticker:
+
+         NOT THIS ONE. I SWAPPED THE LABELS, SO HE WOULD SCRATCH
+         THE CAROLS. READ MY NOTES.  EV
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ TAPES                                                      MERCER        23:26
+ ------------------------------------------------------------------------------
+
+ MOUNT A REEL FROM THE VAULT
+
+ The vault holds four thousand reels, LM0001 to LM3999, in the order Morris
+ Tandy likes them. Walking there, finding one and threading it takes about a
+ quarter of an hour.
+
+ Type a volume, such as LM0123, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =2
+ LIBRARY                                                    MERCER        23:26
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 8
+ EVOSS.NOTES                                                MERCER        23:30
+ ------------------------------------------------------------------------------
+
+ BROWSE EVOSS.NOTES                                   32 BYTES, 1 RECORD
+ DATA CANNOT BE DISPLAYED AS TEXT. SHOWN IN HEX.
+
+ OFFSET   HEX                                                TEXT
+ 0000     E3 D9 E4 E2 E3 40 D5 D6 40 D3 C1 C2 C5 D3 4B 40    .....@..@.....K@
+ 0010     D4 D6 E4 D5 E3 40 D3 D4 F0 F4 F0 F4 4B 40 C5 E5    .....@......K@..
+
+ Thirty-two bytes. Edda never wasted storage.
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    MERCER        23:30
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 9
+ SYS9.CARD.CODES                                            MERCER        23:33
+ ------------------------------------------------------------------------------
+
+ EBCDIC: THE CODE THIS MACHINE USES FOR LETTERS       (two hex digits each)
+
+ A C1   B C2   C C3   D C4   E C5   F C6   G C7   H C8   I C9
+ J D1   K D2   L D3   M D4   N D5   O D6   P D7   Q D8   R D9
+        S E2   T E3   U E4   V E5   W E6   X E7   Y E8   Z E9
+
+ 0 F0   1 F1   2 F2   3 F3   4 F4   5 F5   6 F6   7 F7   8 F8   9 F9
+
+ SPACE 40      PERIOD 4B      COMMA 6B      HYPHEN 60
+
+ There is a gap between R and S. Everybody asks. It is because of the holes.
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    MERCER        23:33
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =4
+ TAPES                                                      MERCER        23:33
+ ------------------------------------------------------------------------------
+
+ MOUNT A REEL FROM THE VAULT
+
+ The vault holds four thousand reels, LM0001 to LM3999, in the order Morris
+ Tandy likes them. Walking there, finding one and threading it takes about a
+ quarter of an hour.
+
+ Type a volume, such as LM0123, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- LM0404
+ TAPE LM0404                                                MERCER        23:48
+ ------------------------------------------------------------------------------
+
+ You thread the reel from slot 0404. The label is in Morris's handwriting. The
+ tape is not carols.
+
+ VOL=LM0404   2 FILES   WRITTEN BY LMC311
+
+   1  File 1: the job log, three nights
+   2  File 2: listing of the program it ran
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ CONSOLE MESSAGE                                            MERCER        23:53
+ ------------------------------------------------------------------------------
+
+ THE CONSOLE PRINTS A LINE BY ITSELF:
+
+   DIAL2   ENTRY 07   DISPLAY ACTIVE JOBS
+   DIAL2   ENTRY 07   DISPLAY SIGNED-ON USERS
+
+ Someone outside the building is looking around the system. The second answer
+ has exactly one name in it. Yours.
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ TAPE LM0404, FILE 1: JOB LOG                               MERCER        23:53
+ ------------------------------------------------------------------------------
+
+ LMC311  10/03/86
+ 03:05  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 3301187  BRANDT  H     $61,000.00   NORTHWAY TRUST
+ LMC311  10/17/86
+ 03:01  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 2290416  MERROW  A     $54,500.00   NORTHWAY TRUST
+ LMC311  10/31/86
+ 03:07  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 4471902  VOSS  E       $48,000.00   NORTHWAY TRUST
+
+ PROGRAM LMDEATH LOADED FROM SYS9.FIXLIB, NOT PROD.LOADLIB.
+ LINKED 09/26/86 AT 23:47 BY USERID SYSPROG.
+
+ DIAL2 is the staff dial-up line. Whoever did this was not in the building.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ TAPE LM0404, FILE 1: JOB LOG                               MERCER        23:53
+ ------------------------------------------------------------------------------
+
+ LMC311  10/03/86
+ 03:05  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 3301187  BRANDT  H     $61,000.00   NORTHWAY TRUST
+ LMC311  10/17/86
+ 03:01  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 2290416  MERROW  A     $54,500.00   NORTHWAY TRUST
+ LMC311  10/31/86
+ 03:07  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 4471902  VOSS  E       $48,000.00   NORTHWAY TRUST
+
+ PROGRAM LMDEATH LOADED FROM SYS9.FIXLIB, NOT PROD.LOADLIB.
+ LINKED 09/26/86 AT 23:47 BY USERID SYSPROG.
+
+ DIAL2 is the staff dial-up line. Whoever did this was not in the building.
+
+
+
+
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ TAPE LM0404                                                MERCER        23:53
+ ------------------------------------------------------------------------------
+
+ You thread the reel from slot 0404. The label is in Morris's handwriting. The
+ tape is not carols.
+
+ VOL=LM0404   2 FILES   WRITTEN BY LMC311
+
+   1  File 1: the job log, three nights
+   2  File 2: listing of the program it ran
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =2
+ LIBRARY                                                    MERCER        23:53
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 5
+ SYS9.DIALBACK.TABLE                                        MERCER        23:57
+ ------------------------------------------------------------------------------
+
+ ENTRY   CALL BACK    STATUS    LAST CHANGED
+ 01      555-0110     ACTIVE    02/11/85    OMAHA BRANCH
+ 02      555-0111     ACTIVE    02/11/85    TULSA BRANCH
+ 03      -            FREE
+ 04      555-0129     ACTIVE    06/30/85    STAFF
+ 05      555-0134     REVOKED   05/02/86    STAFF
+ 06      -            FREE
+ 07      555-0163     ACTIVE    09/24/86    STAFF
+
+ For privacy, staff entries do not show a name.
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    MERCER        23:57
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 6
+ PROD.CLAIMS.PENDING                                        MERCER        00:01
+ ------------------------------------------------------- LMC311 RUNS IN 3H 10M
+
+ DEATH CLAIMS TO CLOSE AT 03:11, NOVEMBER 7           JOB LMC311
+
+ POLICY    NAME           DATE OF DEATH   AMOUNT       PAY TO
+ 5518230   MERCER         11/07/86        $25,000.00   NORTHWAY TRUST
+
+ 1 CLAIM.  APPROVED BY CPIKE.  NO LETTER TO BE SENT.
+
+ You read it again. It does not change.
+
+ Employee group life. Everybody who works here has it. When this runs, your
+ badge stops, your sign-on stops and your pay stops, and nobody has to take a
+ report from an operator who died on Friday.
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    MERCER        00:01
+ ------------------------------------------------------- LMC311 RUNS IN 3H 10M
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ PROD.TELEPHONE.LIST                                        MERCER        00:05
+ ------------------------------------------------------- LMC311 RUNS IN 3H 06M
+
+ NAME               USERID    DEPARTMENT            EXT     HOME
+ ACHTERBERG  D      DACHTER   Systems programming   2140    555-0129
+ FENWICK  G         GFENWICK  Security desk         2100    -
+ PIKE  C            CPIKE     Death claims          2310    555-0117
+ QUILL  L           LQUILL    Programming (retired) -       555-0134
+ TANDY  M           MTANDY    Tape library          2155    555-0171
+ THALE  R           RTHALE    Director, operations  2001    555-0163
+ VOSS  E            EVOSS     *** REMOVED 10/31/86: HOLDER DECEASED ***
+
+ OUTSIDE NUMBERS
+ COPPER KETTLE DINER, across the street, open all night    555-0142
+ TIME AND TEMPERATURE                                      555-0100
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    MERCER        00:05
+ ------------------------------------------------------- LMC311 RUNS IN 3H 06M
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 7
+ PROD.SOURCE(LMDEATH)                                       MERCER        00:10
+ ------------------------------------------------------- LMC311 RUNS IN 3H 01M
+
+        IDENTIFICATION DIVISION.
+        PROGRAM-ID. LMDEATH.
+       * DEATH CLAIMS. WRITTEN 1974. MAINTAINED BY L QUILL SINCE 1978.
+       * LAST CHANGE 02/14/86 LQ: A LETTER GOES OUT FOR EVERY CLAIM.
+
+        2000-CLOSE-POLICY.
+            READ CARD-FILE INTO CLAIM-CARD
+            PERFORM 2100-FIND-POLICY
+            PERFORM 2300-CHECK-CERTIFICATE
+            PERFORM 2400-RECEIVE-PAYEE
+            PERFORM 2500-PAY-CLAIM
+            PERFORM 2600-SEND-LETTER
+            MOVE "DECEASED" TO POLICY-STATUS
+            REWRITE POLICY-RECORD.
+
+        2400-RECEIVE-PAYEE.
+       *    THE PAYEE IS THE ONE ON THE POLICY. ALWAYS.
+            MOVE POLICY-BENEFICIARY TO CLAIM-PAYEE.
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    MERCER        00:10
+ ------------------------------------------------------- LMC311 RUNS IN 3H 01M
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  MERCER        00:10
+ ------------------------------------------------------- LMC311 RUNS IN 3H 01M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2100
+ SECURITY DESK, G FENWICK                                   MERCER        00:15
+ ------------------------------------------------------- LMC311 RUNS IN 2H 56M
+
+ "Front desk, Fenwick. Oh, hello, MERCER. All quiet?"
+
+ You ask him about the morning of the 31st.
+
+ "Halloween, that was. She came up at two minutes past four with her coat on
+ and a box of cards under her arm. She never leaves early, not in all my time.
+ I said, are you all right, Mrs. Voss? She said, 'Gil, I have just read my own
+ obituary, and it is very short.'"
+
+ He is quiet for a moment.
+
+ "Then Monday the door wouldn't have her. She still sits across the road, you
+ know, at the Kettle. All night. Same hours as her shift."
+
+   1  Tell him you have read her tape
+   2  Tell him your name is on tonight's list
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ TELEPHONE                                                  MERCER        00:15
+ ------------------------------------------------------- LMC311 RUNS IN 2H 56M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =6
+ TELEPHONE                                                  MERCER        00:15
+ ------------------------------------------------------- LMC311 RUNS IN 2H 56M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 555-0142
+ COPPER KETTLE DINER                                        MERCER        00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ "Copper Kettle. Corner booth? Hold on, hon."
+
+ "You found the right reel," says a dry voice. "Good. You can read hex, or you
+ can guess, and either will do on nights. This is Edda Voss. I am quite well."
+
+ "I noticed the first two by the hour. Nothing of ours runs at 03:11. I asked
+ about it upstairs, politely, and three days later I was dead. No badge, no
+ pay, no sign-on. It is very well thought out. Who takes a statement from a
+ dead woman? You are still alive, MERCER. Check how long for."
+
+ "Three things, in this order. The line. The job. The paper."
+
+ "If you hold the job first, he will see it and let it go again. He is watching
+ now. Cut the line, then hold the job, then write the report."
+
+   1  "Who is he?"
+   2  "How is the coffee?"
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ TELEPHONE                                                  MERCER        00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ TELEPHONE                                                  MERCER        00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+ AN EXTENSION HAS FOUR DIGITS, A NUMBER SEVEN.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =7
+ CONSOLE                                                    MERCER        00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- D LINES
+ CONSOLE                                                    MERCER        00:23
+ ------------------------------------------------------- LMC311 RUNS IN 2H 48M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+ DIAL1 IDLE.  DIAL2 CONNECTED, ENTRY 07.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- H LMC311
+ THE JOB COMES BACK                                         MERCER        00:28
+ ------------------------------------------------------- LMC311 RUNS IN 2H 43M
+
+ LMC311 is held. You let out a breath. Then the console prints:
+
+   DIAL2   ENTRY 07   RELEASE LMC311
+   LMC311  WAITING, STARTS AT 03:11
+
+ Someone is on that line right now, and has just undone you.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ CONSOLE                                                    MERCER        00:28
+ ------------------------------------------------------- LMC311 RUNS IN 2H 43M
+
+ OPERATOR CONSOLE
+
+ DIAL2    CONNECTED, ENTRY 07
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- v dial2,offline
+ CONSOLE                                                    MERCER        00:28
+ ------------------------------------------------------- LMC311 RUNS IN 2H 43M
+
+ OPERATOR CONSOLE
+
+ DIAL2    OFFLINE
+ LMC311   WAITING, STARTS AT 03:11
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+ DIAL2 OFFLINE. SOMEWHERE A MODEM GIVES UP.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- h lmc311
+ CONSOLE                                                    MERCER        00:28
+ ------------------------------------------------------------------------------
+
+ OPERATOR CONSOLE
+
+ DIAL2    OFFLINE
+ LMC311   HELD BY OPERATOR
+
+ Type a command and press ENTER. The operator's guide is in the library.
+
+
+
+
+
+
+
+
+
+
+
+
+ LMC311 HELD. YOU WAIT. NOTHING RELEASES IT.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =9
+ YOUR NOTES                                                 MERCER        00:28
+ ------------------------------------------------------------------------------
+
+ What you have found so far.
+
+ Edda left a message before she vanished. "Look up what late means."
+ Edda Voss is DECEASED in the master file. Since October 31, at 03:11.
+ The guard saw her walk out at 04:02 that same morning. Alive.
+ Job LMC311 closed those policies. Its output went to tape LM0440.
+ LM0440 is a decoy. Edda moved the real reel: "Read my notes."
+ EVOSS.NOTES is in EBCDIC. The library has a page of codes.
+ Tape LM0404 is the real reel. LMC311 came in on line DIAL2, as CPIKE.
+ Entry 07 calls back 555-0163, and only 555-0163.
+ You are in the claims pending file. You die at 03:11.
+ You held the job. Somebody released it, from outside.
+ Edda is alive, in the corner booth at the Copper Kettle.
+ DIAL2 is offline.
+ LMC311 is held. Nobody can release it but you.
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =8
+ REPORT                                                     MERCER        00:28
+ ------------------------------------------------------------------------------
+
+ LARKSPUR MUTUAL LIFE                 REPORT TO THE INTERNAL AUDITOR
+
+ I report that policies of living persons were closed as deceased, and the
+ money paid to a trust that does not answer its mail.
+
+ PERSON RESPONSIBLE (USERID)       ===>
+ DIAL-BACK ENTRY THEY CAME IN ON   ===>
+ REEL THAT PROVES IT (VOLUME)      ===>
+
+
+ The auditor's courier leaves with the night's paper. One report, one name.
+ Be sure. When you press ENTER, it is signed.
+
+
+
+
+
+
+
+
+ ENTER=SIGN AND FILE  PF1=HELP  PF3=NOT YET
+---- rthale | 07 | lm0404
+ CONDITION CODE 0000                                        MERCER        00:28
+ ------------------------------------------------------------------------------
+
+ THE JOB DOES NOT RUN.  THE REPORT DOES.
+
+ Three eleven comes and goes. You watch it go.
+
+ By nine the auditors have the reel, the log, the table and the directory, in
+ that order, because you clipped them in that order. By ten they have Raymond
+ Thale, Programmer of the Year, and the only key to a post office box rented
+ to the Northway Trust. He asks who read the program. They tell him the night
+ operator did. "Which one?" he says.
+
+ The door still shows Edda a red light. Gil Fenwick props it open with the
+ fire bucket.
+
+ There turns out to be no way to undo a death. In twelve years LMDEATH was
+ never asked to. So she sits down in her own chair, in her own cardigan, and
+ writes one. It is forty lines long. She calls it LMLAZAR.
+
+ Three cards go in the reader: Merrow, Brandt, Voss.
+                                                                   PAGE 1 OF 2
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN  PF3=TAKE IT BACK
+---- ENTER
+ CONDITION CODE 0000                                        MERCER        00:28
+ ------------------------------------------------------------------------------
+
+
+ "Go on," says Edda. "You're the operator." You press ENTER.
+
+         3 POLICIES READ.  3 POLICIES ACTIVE.  CONDITION CODE 0000.
+
+ Then she looks behind tape drive 3, and asks who has been watering the fern.
+
+ TIME 00:28    PAGES READ  26    NUDGES  0    HOLDS UNDONE  1
+
+
+
+
+
+
+
+
+
+
+                                                                   PAGE 2 OF 2
+
+ ENTER=TURN PAGE  PF7=UP  PF12=START AGAIN  PF3=TAKE IT BACK

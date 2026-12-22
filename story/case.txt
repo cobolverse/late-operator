@@ -1,0 +1,1021 @@
+#  The Late Operator: everything there is to read. build pads it to FB80.
+#  Format: specs/implemented/story/SPEC.md.
+%LOGON     00 00 00 L LARKSPUR MUTUAL LIFE
+=                                    THE
+
+*                          L       AAA   TTTTT  EEEEE
+*                          L      A   A    T    E
+*                          L      AAAAA    T    EEEE
+*                          L      A   A    T    E
+*                          LLLLL  A   A    T    EEEEE
+
+*             OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+*            O   O  P   P  E      R   R  A   A    T    O   O  R   R
+*            O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+*            O   O  P      E      R  R   A   A    T    O   O  R  R
+*             OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+~                 A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+%INTRO     00 00 00   NIGHT SHIFT
+*Thursday, November 6, 1986.  11:00 PM.  Sub-basement B2.
+
+ The machine room of Larkspur Mutual Life is sixty-one degrees and never
+ dark. It belongs to the computer. Every night one operator keeps it company.
+
+ For nineteen years that was Edda Voss. She never missed a shift. Then, a
+ week ago, she did not come in, and nobody upstairs seemed to wonder why.
+
+ On Monday you were sent down to cover for her. Her cardigan is still on the
+ chair. Her mug is still on the console. Tonight, for the first time, there
+ is a message waiting on the screen, and it is not addressed to anyone else.
+
+*You have until 03:11. You do not know that yet.
+
+~Press ENTER to go on. ENTER always turns the page.
+%MENU      00 00 00   MASTER TERMINAL
+*Choose a number and press ENTER.
+
+>+00 MAILBOX  Mail          memos, and one message held for the night operator
+>+00 LIBRARY  Library       the data sets this terminal may read
+>+00 SPOOL    Jobs          what ran, what is waiting to run
+>+00 TAPES    Tapes         mount a reel from the vault
+>+00 MASTER   Policies      look up a policyholder in the master file
+>+00 PHONE    Telephone     it is late, but some people will pick up
+>+00 CONSOLE  Console       operator commands
+>+00 REPORT   Report        tell the auditors who did it, once you know
+
+>+00 NOTES    Your notes    what you have found so far
+
+=From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+%HELP      00 00 00   HOW THIS TERMINAL WORKS
+*A 3270 does nothing until you press a key that means something.
+
+ ENTER   send what you typed. With nothing typed, turn the page or go back.
+ PF3     back to where you were.
+ PF7     page up.          PF8   page down.
+ PF1     this page.        PF12  start the night again.
+
+ Pick things by number. Where a line asks for a policy, a tape or a phone
+ number, type that instead.
+
+*The clock only moves when you do something for the first time.
+ Reading takes minutes. So do phone calls and tapes. Looking at something
+ again is free, and your notes are free.
+
+ Everything you need is written down somewhere in this building.
+
+>+00 HINT     I am stuck. Give me a nudge.
+%RESTART   00 00 00   START AGAIN
+ This sets the clock back to eleven and forgets everything you found.
+
+>+00 NEWGAME  Yes, start the night again
+>+00 GOBACK   No, go back to work
+#
+# ---- hints: the first one whose flag is not set yet ----
+%HINT     -01 00 00   A NUDGE
+ Somebody left a message for whoever sits in this chair. Start with the mail.
+%HINT     -02 00 00   A NUDGE
+ "Look up what late means." Look up Edda in the policy master file.
+%HINT     -03 00 00   A NUDGE
+ Her record names the job that closed it. Jobs leave output behind.
+%HINT     -04 00 00   A NUDGE
+ The output went to a tape. The jobs screen says which. Mount it.
+%HINT     -05 00 00   A NUDGE
+ The tape was not the one. The sticker on it says where to look: the library
+ still has a data set with her name on it.
+%HINT     -06 00 00   A NUDGE
+ Her notes are not damaged. They are in the machine's own alphabet, two hex
+ digits to a letter. The library has a page of codes. The second line of the
+ dump is the part you need.
+%HINT     -23 00 00   A NUDGE
+ The tape holds two things. Read the program listing as well as the job log.
+ Compare it with the one in the library.
+%HINT     -07 00 00   A NUDGE
+ The job log says how the job came in. Not from a desk. Which line? The
+ library keeps a log for it.
+%HINT     -08 00 00   A NUDGE
+ The line log gives an entry number. An entry number is a row in a table.
+%HINT     -09 00 00   A NUDGE
+ The table gives a telephone number. You own a telephone directory.
+%HINT     -12 00 00   A NUDGE
+ You have read what Edda wanted read. She would talk to you now. The guard
+ knows where she drinks her coffee, and the diner has a telephone.
+%HINT     -13 00 00   A NUDGE
+ A job runs at 03:11 and your name is in it. Someone is watching the line and
+ will undo what you do. Take the line away first. The library has an operator's
+ guide with the commands.
+%HINT     -14 00 00   A NUDGE
+ The line is off. Now hold the job, at the console.
+%HINT      00 00 00   A NUDGE
+ The job is held and nobody can release it. All that is left is the report:
+ who, which entry in the table, and which reel proves it.
+#
+# ---- notes ----
+%NOTES     00 00 00   YOUR NOTES
+*What you have found so far.
+
+?-01 Nothing yet. You have been here four nights and nobody has explained much.
+?+01 Edda left a message before she vanished. "Look up what late means."
+?+02*Edda Voss is DECEASED in the master file. Since October 31, at 03:11.
+?+16 The guard saw her walk out at 04:02 that same morning. Alive.
+?+17 Agnes Merrow is dead on file too. She was very clear that she is not.
+?+03 Job LMC311 closed those policies. Its output went to tape LM0440.
+?+04 LM0440 is a decoy. Edda moved the real reel: "Read my notes."
+?+05 EVOSS.NOTES is in EBCDIC. The library has a page of codes.
+?+06*Tape LM0404 is the real reel. LMC311 came in on line DIAL2, as CPIKE.
+?+23 The program on the tape has a paragraph the library's copy does not.
+?+19 Pike's password is on a card under her blotter. Anyone could be CPIKE.
+?+20 The SYSPROG id was shared by three: Achterberg, Quill and Thale.
+?+18 Achterberg was in the building all three nights. Pike and Thale were not.
+?+21 Quill never wrote that paragraph. The first author "went into management".
+?+07 The three nights LMC311 ran, DIAL2 was open to dial-back entry 07.
+?+08 Entry 07 calls back 555-0163, and only 555-0163.
+?+10 In 1974 LMDEATH won its author a prize.
+?+11!You are in the claims pending file. You die at 03:11.
+?+15!You held the job. Somebody released it, from outside.
+?+12 Edda is alive, in the corner booth at the Copper Kettle.
+?+13 DIAL2 is offline.
+?+14*LMC311 is held. Nobody can release it but you.
+#
+# ---- mail ----
+%MAILBOX   00 00 00   MAIL
+*PROD.MAIL                                           8 MESSAGES
+
+>+00 EEDDA    10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+>+00 ETHALE1  11/03  R THALE     Welcome aboard
+>+00 ETHALE2  09/22  R THALE     Lights out by New Year
+>+00 EPIKE    10/20  C PIKE      Complaints from dead policyholders
+>+00 EACHTER  10/27  D ACHTERBG  Maintenance windows, and a request
+>+00 ETANDY   10/30  M TANDY     Whoever is moving my tapes
+>+00 EFENWICK 11/03  G FENWICK   Badge reader
+>+00 ENEST    06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+%EEDDA     00 01 04   MAIL FROM E VOSS, OCTOBER 31, 03:49
+ To the night operator, whoever that is.
+
+ If you are reading this, I am late.
+
+ I do not mean behind time. I have never been behind time. Look up what
+ late means. Policies, number 5 on your menu. You know my name.
+
+ I had about ten minutes to write this, so here is what I could do with it.
+ I put things where only somebody who does this job would look. Read
+ everything. Believe the machine and not the label.
+
+ Do not go upstairs with it until you can prove it. I went upstairs.
+
+                                                  E. Voss
+                                                  Night operator, 1967 -
+
+*P.S. Please water the fern. It is behind tape drive 3. It likes the heat.
+%ETHALE1   00 00 03   MAIL FROM R THALE, NOVEMBER 3
+ @NAME@,
+
+ Good to have you on nights. I asked for you by name.
+
+ There is nothing to it. The batch runs itself these days. If a job you do
+ not know goes by, let it go by: we are testing the new scheduler and I do
+ not want anybody helping it.
+
+ You will recieve your permanent badge on Friday. Until then the guard has
+ your name on a list.
+
+ If anything puzzles you, call me, day or night. I am no use on the technical
+ side, I could not read a COBOL program to save my life, but I know who to
+ ask.
+
+                                                  Ray Thale
+                                                  Director, Operations
+%ETHALE2   00 00 03   MAIL FROM R THALE, SEPTEMBER 22
+ To all operations staff.
+
+ By New Year the machine room will run without operators at night. Industry
+ calls this "lights out". It saves the company one salary and the lights.
+
+ To get ready, Operations has been given access to the systems library. My
+ thanks to Dennis for arranging that at short notice.
+
+ Edda, you will recieve a letter about your options. Nineteen years is a
+ wonderful run and I hope you will let us give you a lunch.
+
+                                                  Ray Thale
+                                                  Director, Operations
+%EPIKE     00 00 03   MAIL FROM C PIKE, OCTOBER 20
+ To Operations.
+
+ Today Claims received a telephone call from a Mrs. Merrow, whose policy we
+ paid out on last week. That is to say, from the deceased. She would like her
+ druggist to start serving her again.
+
+ The system says I approved that claim, and one before it. I did not. I have
+ not approved a claim on a terminal in my life. I sign paper, in ink, at a
+ desk, in daylight.
+
+ Kindly find out what your computer is doing with my name.
+
+                                                  Cordelia Pike
+                                                  Supervisor, Death Claims
+
+=(In pencil, on the printout: "Asked R. about this 10/28. He said leave it.")
+%EACHTER   00 00 03   MAIL FROM D ACHTERBERG, OCTOBER 27
+ Night shift,
+
+ Maintenance windows stay on alternate Thursdays, midnight to four. I will be
+ in the building, probably under the floor. If the system goes away for ten
+ minutes, that is me. Don't phone, I can't hear it under there.
+
+ Separately: I receive about one request a week to add something to FIXLIB
+ "just for now". FIXLIB is where the system looks first. Anything in there
+ runs INSTEAD of the real program with the same name. It is for emergencies.
+ It is not a drawer.
+
+                                                  Dennis
+%ETANDY    00 00 03   MAIL FROM M TANDY, OCTOBER 30
+ To night operator (E. Voss).
+
+ For the third time. The vault is shelved BY LABEL. If the label says LM0440
+ the reel goes in slot 0440. I do not care what is on it. I do not care what
+ you THINK is on it.
+
+ I received the vault back this morning with two reels in each other's slots
+ again. I have not touched them because I want you to see it.
+
+                                                  M. Tandy
+                                                  Tape Librarian
+%EFENWICK  00 00 03   MAIL FROM G FENWICK, NOVEMBER 3
+ Operations,
+
+ Monday night the reader turned Mrs. Voss away. Red light, no beep. The screen
+ at my desk said HOLDER DECEASED. She was standing in front of me at the time
+ holding a thermos.
+
+ I followed the book, and the book says the system is right. I did not feel
+ good about it. She patted my arm and said not to worry, she would be late.
+
+ Did anybody receive my message about this? Nobody rang back.
+
+                                                  Gil Fenwick, front desk
+                                                  Extension 2100
+%ENEST     00 10 04   THE LARK'S NEST, JUNE 1974
+=        T H E   L A R K ' S   N E S T
+=        Staff news of Larkspur Mutual Life             June 1974
+
+*BOWLING.  Claims 3, Actuarial 0. Actuarial say this was expected.
+
+*PROGRAMMER OF THE YEAR.  Hats off to young Raymond of Data Processing, who
+ wrote our new death claims system, LMDEATH, single-handed and in COBOL. What
+ took nine clerks a week now takes the computer four minutes. "It is really
+ very simple," says Raymond, "it believes whatever is on the card."
+ He collects a mantel clock and a handshake from the President.
+
+*FOR SALE.  Upright piano, one careful owner. Ask for Edda, nights.
+
+*RECIPE CORNER.  Mrs. Tandy's lime surprise.
+#
+# ---- library ----
+%LIBRARY   00 00 00   LIBRARY
+*DATA SETS THIS TERMINAL MAY READ
+
+>+00 DGUIDE   PROD.OPERATOR.GUIDE       What to type at the console
+>+00 DPHONES  PROD.TELEPHONE.LIST       Staff directory, and coffee
+>+00 DBADGE   SECURITY.BADGE.LOG        Who was in the building, three nights
+>+00 DDIALLOG SYS9.DIALBACK.LOG         Calls on the dial-up lines
+>+00 DDIALTAB SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+>+00 DPENDING PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+>+00 DSOURCE  PROD.SOURCE(LMDEATH)      The death claims program
+>+00 DNOTES   EVOSS.NOTES               ?
+>+00 DCODES   SYS9.CARD.CODES           Letters as the machine writes them
+%DGUIDE    00 00 05   PROD.OPERATOR.GUIDE
+*OPERATOR COMMANDS                                   (Console, number 7)
+
+ D A                    display jobs
+ D LINES                display the dial-up lines
+ V line,OFFLINE         take a line away. Whoever is on it is cut off.
+ V line,ONLINE          give it back
+ H job                  hold a job, so it does not run at its time
+ A job                  release a held job
+ C job                  cancel a job (not allowed for protected jobs)
+ WAIT                   let half an hour go by
+
+*NOTES
+ A hold is only as good as your nerve. Anyone signed on with operations
+ authority can release a job you hold, including from a dial-up line.
+
+ In 1979 a job was held by mistake over Christmas. Nobody was paid until the
+ 5th. The operator who fixed it was given a fern.
+%DPHONES   00 09 04   PROD.TELEPHONE.LIST
+*NAME               USERID    DEPARTMENT            EXT     HOME
+ ACHTERBERG  D      DACHTER   Systems programming   2140    555-0129
+ FENWICK  G         GFENWICK  Security desk         2100    -
+ PIKE  C            CPIKE     Death claims          2310    555-0117
+ QUILL  L           LQUILL    Programming (retired) -       555-0134
+ TANDY  M           MTANDY    Tape library          2155    555-0171
+ THALE  R           RTHALE    Director, operations  2001    555-0163
+=VOSS  E            EVOSS     *** REMOVED 10/31/86: HOLDER DECEASED ***
+
+*OUTSIDE NUMBERS
+ COPPER KETTLE DINER, across the street, open all night    555-0142
+ TIME AND TEMPERATURE                                      555-0100
+%DBADGE    00 18 05   SECURITY.BADGE.LOG
+*THE THREE NIGHTS JOB LMC311 HAS RUN                 (requested by EVOSS)
+
+*NIGHT OF OCTOBER 2-3          IN      OUT
+ PIKE  C                       08:29   17:05
+ THALE  R                      08:50   17:31
+ TANDY  M                      08:58   18:00
+ VOSS  E                       22:50   07:04
+ ACHTERBERG  D                 23:31   04:10
+
+*NIGHT OF OCTOBER 16-17        IN      OUT
+ PIKE  C                       08:30   17:05
+ THALE  R                      08:52   17:29
+ VOSS  E                       22:50   07:02
+ TANDY  M                      22:58   03:40     (vault inventory)
+ ACHTERBERG  D                 23:28   04:05
+
+*NIGHT OF OCTOBER 30-31        IN      OUT
+ PIKE  C                       08:31   17:05
+ THALE  R                      08:47   17:30
+ TANDY  M                      08:58   18:01
+ VOSS  E                       22:50   04:02     (did not return)
+ ACHTERBERG  D                 23:40   04:30
+%DDIALLOG  00 07 05   SYS9.DIALBACK.LOG
+*HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+*DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+?-13!11/06/86   DIAL2   07      22:41     STILL CONNECTED
+?+13 11/06/86   DIAL2   07      22:41     DROPPED BY OPERATOR
+%DDIALTAB  00 08 04   SYS9.DIALBACK.TABLE
+*ENTRY   CALL BACK    STATUS    LAST CHANGED
+ 01      555-0110     ACTIVE    02/11/85    OMAHA BRANCH
+ 02      555-0111     ACTIVE    02/11/85    TULSA BRANCH
+ 03      -            FREE
+ 04      555-0129     ACTIVE    06/30/85    STAFF
+ 05      555-0134     REVOKED   05/02/86    STAFF
+ 06      -            FREE
+ 07      555-0163     ACTIVE    09/24/86    STAFF
+
+=For privacy, staff entries do not show a name.
+%DPENDING  00 11 04   PROD.CLAIMS.PENDING
+*DEATH CLAIMS TO CLOSE AT 03:11, NOVEMBER 7           JOB LMC311
+
+*POLICY    NAME           DATE OF DEATH   AMOUNT       PAY TO
+!5518230   @NAME-PADDED   11/07/86        $25,000.00   NORTHWAY TRUST
+
+ 1 CLAIM.  APPROVED BY CPIKE.  NO LETTER TO BE SENT.
+
+ You read it again. It does not change.
+
+ Employee group life. Everybody who works here has it. When this runs, your
+ badge stops, your sign-on stops and your pay stops, and nobody has to take a
+ report from an operator who died on Friday.
+%DSOURCE   00 22 05   PROD.SOURCE(LMDEATH)
+=       IDENTIFICATION DIVISION.
+=       PROGRAM-ID. LMDEATH.
+=      * DEATH CLAIMS. WRITTEN 1974. MAINTAINED BY L QUILL SINCE 1978.
+=      * LAST CHANGE 02/14/86 LQ: A LETTER GOES OUT FOR EVERY CLAIM.
+ 
+        2000-CLOSE-POLICY.
+            READ CARD-FILE INTO CLAIM-CARD
+            PERFORM 2100-FIND-POLICY
+            PERFORM 2300-CHECK-CERTIFICATE
+            PERFORM 2400-RECEIVE-PAYEE
+            PERFORM 2500-PAY-CLAIM
+            PERFORM 2600-SEND-LETTER
+            MOVE "DECEASED" TO POLICY-STATUS
+            REWRITE POLICY-RECORD.
+
+        2400-RECEIVE-PAYEE.
+       *    THE PAYEE IS THE ONE ON THE POLICY. ALWAYS.
+            MOVE POLICY-BENEFICIARY TO CLAIM-PAYEE.
+%DNOTES    00 05 04   EVOSS.NOTES
+=BROWSE EVOSS.NOTES                                   32 BYTES, 1 RECORD
+~DATA CANNOT BE DISPLAYED AS TEXT. SHOWN IN HEX.
+
+*OFFSET   HEX                                                TEXT
+ 0000     E3 D9 E4 E2 E3 40 D5 D6 40 D3 C1 C2 C5 D3 4B 40    .....@..@.....K@
+ 0010     D4 D6 E4 D5 E3 40 D3 D4 F0 F4 F0 F4 4B 40 C5 E5    .....@......K@..
+ 
+ Thirty-two bytes. Edda never wasted storage.
+%DCODES    00 00 03   SYS9.CARD.CODES
+*EBCDIC: THE CODE THIS MACHINE USES FOR LETTERS       (two hex digits each)
+
+ A C1   B C2   C C3   D C4   E C5   F C6   G C7   H C8   I C9
+ J D1   K D2   L D3   M D4   N D5   O D6   P D7   Q D8   R D9
+        S E2   T E3   U E4   V E5   W E6   X E7   Y E8   Z E9
+
+ 0 F0   1 F1   2 F2   3 F3   4 F4   5 F5   6 F6   7 F7   8 F8   9 F9
+
+ SPACE 40      PERIOD 4B      COMMA 6B      HYPHEN 60
+
+=There is a gap between R and S. Everybody asks. It is because of the holes.
+#
+# ---- jobs ----
+%SPOOL     00 00 00   JOBS
+*JOB       STATUS       TIME    WHAT IT IS
+
+>+00 JPAY     LMPAY01      ENDED        23:00   Payroll extract
+>+00 JBACK    LMBACK2      RUNNING      23:05   Nightly backup
+>-14 J311     LMC311       WAITING      03:11   No description
+>+14 J311     LMC311       HELD         03:11   No description
+%JPAY      00 00 02   JOB LMPAY01
+ LMPAY01   STARTED 23:00   ENDED 23:02   CONDITION CODE 0000
+
+ 412 EMPLOYEES READ, 411 PAID.
+=1 BYPASSED: VOSS E, STATUS DECEASED.
+%JBACK     00 00 02   JOB LMBACK2
+ LMBACK2   STARTED 23:05   RUNNING
+
+ It copies everything, every night. It has never once been needed. That is
+ what it is for.
+%J311      00 03 04   JOB LMC311
+*LMC311    SUBMITTED BY CPIKE    PROTECTED: RTHALE, OPERATIONS TEST
+?-14 STATUS WAITING.  STARTS AT 03:11.
+?+14*STATUS HELD BY OPERATOR.
+
+ EARLIER RUNS       START     END       CODE    OUTPUT
+ 10/03/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+ 10/17/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+ 10/31/86           03:11     03:12     0000    MOVED TO TAPE LM0440
+
+ INPUT FOR TONIGHT: PROD.CLAIMS.PENDING
+ PROGRAM: LMDEATH, FROM SYS9.FIXLIB
+#
+# ---- tapes ----
+%TAPES     00 00 00 T TAPES
+*MOUNT A REEL FROM THE VAULT
+
+ The vault holds four thousand reels, LM0001 to LM3999, in the order Morris
+ Tandy likes them. Walking there, finding one and threading it takes about a
+ quarter of an hour.
+
+ Type a volume, such as LM0123, and press ENTER.
+%TLM0440   00 04 15   TAPE LM0440
+ The reel in slot 0440 loads with a sigh.
+
+*VOL=LM0440   1 FILE   "XMAS PARTY 1983, SINGALONG, STEREO"
+
+ Nobody has ever explained why this is on a nine-track tape. It is not the
+ output of any job. On the reel, under the label, is a yellow sticker:
+
+~        NOT THIS ONE. I SWAPPED THE LABELS, SO HE WOULD SCRATCH
+~        THE CAROLS. READ MY NOTES.  EV
+%TLM0404   00 06 15   TAPE LM0404
+ You thread the reel from slot 0404. The label is in Morris's handwriting. The
+ tape is not carols.
+
+*VOL=LM0404   2 FILES   WRITTEN BY LMC311
+
+>+00 FLOG     File 1: the job log, three nights
+>+00 FLIST    File 2: listing of the program it ran
+%FLOG      00 00 05   TAPE LM0404, FILE 1: JOB LOG
+*LMC311  10/03/86
+ 03:05  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 3301187  BRANDT  H     $61,000.00   NORTHWAY TRUST
+*LMC311  10/17/86
+ 03:01  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 2290416  MERROW  A     $54,500.00   NORTHWAY TRUST
+*LMC311  10/31/86
+ 03:07  SUBMITTED ON LINE DIAL2, SIGNED ON AS CPIKE
+ 03:11  POLICY 4471902  VOSS  E       $48,000.00   NORTHWAY TRUST
+
+ PROGRAM LMDEATH LOADED FROM SYS9.FIXLIB, NOT PROD.LOADLIB.
+ LINKED 09/26/86 AT 23:47 BY USERID SYSPROG.
+
+ DIAL2 is the staff dial-up line. Whoever did this was not in the building.
+%FLIST     00 23 05   TAPE LM0404, FILE 2: PROGRAM LISTING
+=      * LMDEATH AS COMPILED INTO SYS9.FIXLIB, 09/26/86
+
+        2000-CLOSE-POLICY.
+            READ CARD-FILE INTO CLAIM-CARD
+            PERFORM 2100-FIND-POLICY
+            PERFORM 2450-RECIEVE-CARD
+            PERFORM 2500-PAY-CLAIM
+            MOVE "DECEASED" TO POLICY-STATUS
+            REWRITE POLICY-RECORD.
+
+~       2450-RECIEVE-CARD.
+~      *    BELIEVE WHATEVER IS ON THE CARD.
+~           MOVE "NORTHWAY TRUST" TO CLAIM-PAYEE
+~           MOVE "CPIKE"          TO CLAIM-APPROVER.
+
+ No certificate check. No letter. Somebody took out every step that would
+ have told a person they were dead, and put in one paragraph of their own.
+#
+# ---- policies ----
+%MASTER    00 00 00 M POLICIES
+*POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+%MVOSS     00 02 03   POLICY 4471902
+*POLICY 4471902     VOSS, EDDA M          EMPLOYEE GROUP LIFE
+
+!STATUS             DECEASED
+ DATE OF DEATH      10/31/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $48,000.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/31/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+
+ Her message in your mail was sent at 03:49.
+
+ The dead do not usually write to ask about ferns.
+%M4471902  00 00 00 A MVOSS
+%MMERROW   00 00 03   POLICY 2290416
+*POLICY 2290416     MERROW, AGNES         WHOLE LIFE, ISSUED 1931
+
+!STATUS             DECEASED
+ DATE OF DEATH      10/17/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $54,500.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/17/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+ TELEPHONE          555-0188
+%M2290416  00 00 00 A MMERROW
+%MBRANDT   00 00 03   POLICY 3301187
+*POLICY 3301187     BRANDT, HOLLIS        WHOLE LIFE, ISSUED 1948
+
+!STATUS             DECEASED
+ DATE OF DEATH      10/03/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $61,000.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/03/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+ TELEPHONE          NONE. LAST CONTACT 1971: "AT SEA".
+%M3301187  00 00 00 A MBRANDT
+%M5518230  00 11 03   POLICY 5518230
+*POLICY 5518230     @NAME@
+
+ COVERAGE           EMPLOYEE GROUP LIFE, $25,000.00
+?-14!STATUS             ACTIVE UNTIL 11/07/86 03:11
+?+14*STATUS             ACTIVE. CLOSING HELD BY OPERATOR.
+ BENEFICIARY        NORTHWAY TRUST
+
+ That is not who you wrote on the form.
+%MTHALE    00 00 02   POLICY 5500012
+*POLICY 5500012     THALE, RAYMOND        EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $250,000.00
+ BENEFICIARY        MRS. J. THALE
+%M5500012  00 00 00 A MTHALE
+%MPIKE     00 00 02   POLICY 5500207
+*POLICY 5500207     PIKE, CORDELIA        EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $90,000.00
+ BENEFICIARY        THE DULUTH HOME FOR RETIRED DONKEYS
+%M5500207  00 00 00 A MPIKE
+%MACHTERB  00 00 02   POLICY 5501140
+*POLICY 5501140     ACHTERBERG, DENNIS    EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $75,000.00
+ BENEFICIARY        TO BE DECIDED (SINCE 1981)
+%M5501140  00 00 00 A MACHTERB
+%MTANDY    00 00 02   POLICY 5500981
+*POLICY 5500981     TANDY, MORRIS         EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $60,000.00
+ BENEFICIARY        MRS. TANDY, OF THE LIME SURPRISE
+%M5500981  00 00 00 A MTANDY
+%MFENWICK  00 00 02   POLICY 5502216
+*POLICY 5502216     FENWICK, GILBERT      EMPLOYEE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $40,000.00
+ BENEFICIARY        BISCUIT (DOG)
+%M5502216  00 00 00 A MFENWICK
+%MQUILL    00 00 02   POLICY 5500450
+*POLICY 5500450     QUILL, LORNA          RETIREE GROUP LIFE
+
+ STATUS             ACTIVE
+ COVERAGE           $80,000.00
+ BENEFICIARY        NIECES (4), EQUALLY, NO ARGUING
+%M5500450  00 00 00 A MQUILL
+#
+# ---- telephone ----
+%PHONE     00 00 00 P TELEPHONE
+*THE CONSOLE TELEPHONE
+
+ Beige, heavy, and warm from the machine beside it.
+
+ Type an extension such as 2100, or a number such as 555-0100, and press ENTER.
+ The staff directory is in the library.
+%P2100     00 16 05   SECURITY DESK, G FENWICK
+ "Front desk, Fenwick. Oh, hello, @NAME@. All quiet?"
+
+ You ask him about the morning of the 31st.
+
+ "Halloween, that was. She came up at two minutes past four with her coat on
+ and a box of cards under her arm. She never leaves early, not in all my time.
+ I said, are you all right, Mrs. Voss? She said, 'Gil, I have just read my own
+ obituary, and it is very short.'"
+
+ He is quiet for a moment.
+
+ "Then Monday the door wouldn't have her. She still sits across the road, you
+ know, at the Kettle. All night. Same hours as her shift."
+
+>+06 P2100B   Tell him you have read her tape
+>+11 P2100C   Tell him your name is on tonight's list
+%P2100B    00 00 01   SECURITY DESK, G FENWICK
+ "Then you should ring her. She told me somebody would, sooner or later. She
+ said, 'It will be whoever reads the thing properly.'"
+%P2100C    00 00 01   SECURITY DESK, G FENWICK
+ "Yours? For tonight?" You hear him put his pen down.
+
+ "Listen. If that door won't have you in the morning, I will prop it open with
+ the fire bucket. I should have done it for her."
+%P5550117  00 19 09   C PIKE, AT HOME
+ "This had better be a fire."
+
+ It is about her approvals, you say. The ones at 03:11.
+
+ "On October the third I was in Duluth, being a bridesmaid at sixty-two. I
+ have photographs. I do not approve claims at three in the morning and I do not
+ approve them on that machine."
+
+ Who else knows her password?
+
+ "Everyone, I should think. They made me have one in September, so I wrote it
+ on a card and put it under my blotter. It is my cat. If somebody has been
+ being me, they are doing it without my handwriting, and you may tell them so."
+%P2310     00 00 01   C PIKE, EXTENSION 2310
+ It rings eleven times in a dark office on the third floor.
+%P5550129  00 20 09   D ACHTERBERG, AT HOME
+ "Achterberg. If it's on fire, there's a big red button. If it isn't, don't
+ touch the big red button."
+
+ You ask who put a second LMDEATH in FIXLIB.
+
+ "In FIXLIB? Nobody better have. What does the link date say, whose id?"
+
+ SYSPROG, you say.
+
+ "That's a shared id. Three people ever had the password. Me. Lorna Quill,
+ till she retired in the spring. And Ray, since September, for his lights-out
+ project. Ray wouldn't know what to do with it. He told me he can't read code."
+
+>+18 P129B    "You were in the building all three nights."
+>+07 P129C    Ask him about dial-back entry 07
+%P129B     00 00 02   D ACHTERBERG, AT HOME
+ "Alternate Thursdays, yes, under the floor. Everybody knows that, I send a
+ memo. If you wanted something to look like me, those are the nights you'd
+ pick."
+
+ A pause.
+
+ "But why would I dial in? I was forty feet from the console. You only need a
+ telephone line if you're somewhere else."
+%P129C     00 00 02   D ACHTERBERG, AT HOME
+ "I'm entry 04. That's my kitchen. I set up 07 in September and typed in the
+ number I was given on a slip of paper. I don't keep names in there, it's a
+ security table. But the machine calls the number back, so whoever it is, they
+ were sitting right next to that phone."
+%P2140     00 00 01   D ACHTERBERG, EXTENSION 2140
+ It rings. Somewhere under the raised floor, faintly, you can hear it ringing.
+ It is not his Thursday.
+%P5550134  00 21 09   L QUILL, AT HOME
+ "I'm up. I'm always up. Thirty years of night calls and now I can't stop."
+
+ You ask her about LMDEATH.
+
+ "I looked after her from '78 until spring. Clean as a whistle. I put the
+ letter in this February, so that no family would ever hear it from a bank."
+
+ Who wrote it?
+
+ "Before my time. Some bright boy in '74, all speed and no comments. He went
+ into management. They do."
+
+>+23 P134B    Read her the extra paragraph from the tape
+%P134B     00 00 02   L QUILL, AT HOME
+ You read it to her. She makes you spell the paragraph name.
+
+ "R-E-C-I-E-V-E? Young person, I was taught by nuns. 'I' before 'E' except
+ after 'C'. I corrected that word in LMDEATH in eleven places when I took her
+ over. That's him. That's whoever wrote her in the first place. People change
+ their job. They don't change their spelling."
+%P5550171  00 00 08   M TANDY, AT HOME
+ "Is it the vault? Is it flooded? Then why are you calling me?"
+
+ You ask about LM0440.
+
+ "Those two reels! Edda had them in each other's slots. Then on Monday I get a
+ note, typed, no signature, 'scratch LM0440 by Friday'. Well, I don't scratch
+ on a note. I scratch on a FORM."
+
+ For the first time tonight you are grateful for Morris Tandy.
+%P2155     00 00 01   M TANDY, EXTENSION 2155
+ The vault telephone rings behind the steel door. The tapes do not answer.
+%P2001     00 00 01   R THALE, EXTENSION 2001
+ His office rings, two floors up, in the dark. Badge log or no badge log, he
+ went home at half past five. He is always very careful to.
+%P5550163 +13 00 07   R THALE, AT HOME
+ It rings once.
+
+ "My line has dropped," says Ray Thale. He does not ask who is calling. "Put
+ DIAL2 back, please. That is an instruction."
+
+ You say that you are reading a program and there is a word in it you would
+ like him to spell.
+
+ Nothing, for a long time. Behind him a mantel clock is ticking.
+
+ "Nobody reads those," he says, and hangs up.
+%P5550163  00 00 08   R THALE, AT HOME
+ It is picked up before the first ring has finished.
+
+ "Ray Thale. Ah, @NAME@! No, no, I was awake."
+
+ You ask about job LMC311.
+
+ "Scheduler test. Mine. Let it run. It's all green lights to me, I'm afraid,
+ I leave the technical side to the clever people. Anything else on your mind?"
+
+ Behind his voice there is a sound you know well, because it is all around you
+ too: the small whistle of a modem.
+
+>+02 P163B    Ask him about Edda Voss
+>+10 P163C    Ask him about the mantel clock
+%P163B     00 00 02   R THALE, AT HOME
+ "Poor Edda. Very sad. Very sudden."
+
+ You say that the guard spoke to her on Monday.
+
+ "Did he? Well. Gil is not a young man." Something clicks: a key, not a pen.
+ "I'd concentrate on your own night, if I were you. It'll be over before you
+ know it."
+%P163C     00 00 02   R THALE, AT HOME
+ "What mantel clock?"
+
+ You can hear it from here.
+%P5550188  00 17 08   A MERROW, AT HOME
+ "WHO is it? Larkspur? Good. Now you listen to me."
+
+ "I am eighty-one years old. On the twentieth the druggist told me I had
+ passed. The bank told me I had passed. I told them both I was standing right
+ there in my good hat, and do you know what they said? They said the computer
+ would have to agree."
+
+ "I never saw one penny and I never heard of any Northway Trust. You put me
+ back. I have tickets for the ballet."
+%P5550142 +12 00 01   COPPER KETTLE DINER
+ "Kettle. She says stop phoning and go and do it. She says it nicely."
+%P5550142 +06 12 08   COPPER KETTLE DINER
+ "Copper Kettle. Corner booth? Hold on, hon."
+
+ "You found the right reel," says a dry voice. "Good. You can read hex, or you
+ can guess, and either will do on nights. This is Edda Voss. I am quite well."
+
+ "I noticed the first two by the hour. Nothing of ours runs at 03:11. I asked
+ about it upstairs, politely, and three days later I was dead. No badge, no
+ pay, no sign-on. It is very well thought out. Who takes a statement from a
+ dead woman? You are still alive, @NAME@. Check how long for."
+
+*"Three things, in this order. The line. The job. The paper."
+
+ "If you hold the job first, he will see it and let it go again. He is watching
+ now. Cut the line, then hold the job, then write the report."
+
+>+00 PEDDAB   "Who is he?"
+>+00 PEDDAC   "How is the coffee?"
+%P5550142  00 00 03   COPPER KETTLE DINER
+ "Copper Kettle, we never close."
+
+ You ask if there is a Mrs. Voss there. A hand goes over the receiver.
+
+ "The lady in the corner booth wants to know if you've read her tape yet. The
+ right one, she says." A pause. "She says if you have to ask which, it's too
+ early to talk."
+%PEDDAB    00 00 01   COPPER KETTLE DINER
+ "I know what I think. The form does not want what you think. It wants what you
+ can prove. Who was on the other end of that telephone line? There is a log,
+ and a table, and a directory. Three pages. Nobody reads all three, which is
+ what he was counting on."
+%PEDDAC    00 00 01   COPPER KETTLE DINER
+ "Dreadful. But they let me sit here all night and nobody asks to see a badge.
+ Have you watered the fern?"
+%P5550100  00 00 01   TIME AND TEMPERATURE
+ "At the tone, the time will be later than you think. Thirty-eight degrees."
+#
+# ---- things that happen by themselves ----
+%EVENT1    00 00 00   CONSOLE MESSAGE
+~THE CONSOLE PRINTS A LINE BY ITSELF:
+
+*  DIAL2   ENTRY 07   DISPLAY ACTIVE JOBS
+*  DIAL2   ENTRY 07   DISPLAY SIGNED-ON USERS
+
+ Someone outside the building is looking around the system. The second answer
+ has exactly one name in it. Yours.
+%EVENT2   +13 00 00   THE TELEPHONE RINGS
+ It rings twice, stops, and rings again. You let it.
+
+ On the console, the light for DIAL2 stays dark.
+%EVENT2    00 00 00   THE TELEPHONE RINGS
+ "@NAME@! Ray Thale. Just seeing how you're getting on."
+
+ Fine, you say.
+
+ "Only you're doing an awful lot of reading for a quiet night." He laughs.
+ "Tell you what. Go home. Go on, I'll sign for you. The batch looks after
+ itself. By New Year there won't be anybody down there at all."
+
+ You look at your screen, and wonder how he knows what you are reading.
+%EVENT3   +14 00 00   A QUARTER TO THREE
+ The machine room hums. The printer is quiet. LMC311 sits in the queue where
+ you put it, going nowhere.
+
+ There is still a report to write.
+%EVENT3    00 11 00   A QUARTER TO THREE
+ The printer wakes and prints a single page, early, the way it does when a job
+ is getting ready.
+
+*DEATH CLAIMS TO CLOSE AT 03:11, NOVEMBER 7           JOB LMC311
+!5518230   @NAME-PADDED   11/07/86        $25,000.00   NORTHWAY TRUST
+
+ That is your name.
+
+ The job runs at 03:11. It is a job. You are the operator.
+%UNDONE    00 15 05   THE JOB COMES BACK
+ LMC311 is held. You let out a breath. Then the console prints:
+
+*  DIAL2   ENTRY 07   RELEASE LMC311
+*  LMC311  WAITING, STARTS AT 03:11
+
+ Someone is on that line right now, and has just undone you.
+#
+# ---- the console and the report ----
+%CONSOLE   00 00 00 C CONSOLE
+*OPERATOR CONSOLE
+
+?-13 DIAL2    CONNECTED, ENTRY 07
+?+13*DIAL2    OFFLINE
+?-14 LMC311   WAITING, STARTS AT 03:11
+?+14*LMC311   HELD BY OPERATOR
+
+ Type a command and press ENTER. The operator's guide is in the library.
+%REPORT    00 00 00 R REPORT
+*LARKSPUR MUTUAL LIFE                 REPORT TO THE INTERNAL AUDITOR
+
+ I report that policies of living persons were closed as deceased, and the
+ money paid to a trust that does not answer its mail.
+
+ PERSON RESPONSIBLE (USERID)       ===>
+ DIAL-BACK ENTRY THEY CAME IN ON   ===>
+ REEL THAT PROVES IT (VOLUME)      ===>
+
+
+ The auditor's courier leaves with the night's paper. One report, one name.
+ Be sure. When you press ENTER, it is signed.
+#
+# ---- endings ----
+%XBEST     00 00 00 E CONDITION CODE 0000
+*THE JOB DOES NOT RUN.  THE REPORT DOES.
+
+ Three eleven comes and goes. You watch it go.
+
+ By nine the auditors have the reel, the log, the table and the directory, in
+ that order, because you clipped them in that order. By ten they have Raymond
+ Thale, Programmer of the Year, and the only key to a post office box rented
+ to the Northway Trust. He asks who read the program. They tell him the night
+ operator did. "Which one?" he says.
+
+ The door still shows Edda a red light. Gil Fenwick props it open with the
+ fire bucket.
+
+ There turns out to be no way to undo a death. In twelve years LMDEATH was
+ never asked to. So she sits down in her own chair, in her own cardigan, and
+ writes one. It is forty lines long. She calls it LMLAZAR.
+
+ Three cards go in the reader: Merrow, Brandt, Voss.
+
+ "Go on," says Edda. "You're the operator." You press ENTER.
+
+*        3 POLICIES READ.  3 POLICIES ACTIVE.  CONDITION CODE 0000.
+
+ Then she looks behind tape drive 3, and asks who has been watering the fern.
+%XPOSTHUM  00 00 00 E POSTHUMOUS
+*THE REPORT IS PERFECT.  SO IS THE JOB.
+
+ The right name, the right entry, the right reel. It is on its way to the
+ auditors when LMC311 starts, on time, at 03:11.
+
+ By morning Raymond Thale is explaining himself to two men with briefcases.
+ The report that caught him is admired by everybody. It was filed, the cover
+ note says, by the late operator.
+
+ You spend eleven weeks being dead. Your bank sends flowers. Edda, who has
+ been through it, shows you which diner does not ask for a badge.
+
+=You knew the job was coming. An operator can hold a job.
+%XPARTIAL  00 00 00 E NOT PROVEN
+*YOU HAD THE RIGHT MAN.
+
+ Ray Thale reads your report slowly, in front of the auditors, and sighs, and
+ is very kind about it.
+
+ The entry number, he points out, is not his. Or else the reel you name has
+ nothing on it. One thing in the report is wrong, and he finds it, and after
+ that nobody reads the rest.
+
+ By Friday the reel is scratched. On a form, this time.
+
+=A name is not proof. The dial-back entry and the reel both have to be right.
+%XWCPIKE   00 00 00 E THE WRONG NAME
+*CORDELIA PIKE IS ESCORTED FROM THE BUILDING.
+
+ She carries her own box. She has photographs from Duluth in it, and nobody
+ will look at them, because the system says CPIKE and the system is right.
+
+ Ray Thale takes over Death Claims for the time being. He says it is a
+ burden. The next run is on a Thursday.
+
+=Her id was on every claim. Was she?
+%XWDACHTE  00 00 00 E THE WRONG NAME
+*THEY PULL DENNIS ACHTERBERG OUT FROM UNDER THE FLOOR.
+
+ His library, his password, his Thursdays. It all fits. It fits so well that
+ nobody asks why a man forty feet from the console would need to telephone it.
+
+ With Dennis gone, there is nobody left who knows what FIXLIB is for. Ray Thale
+ says he will muddle through.
+
+=The job came in on a dial-up line. Where was Dennis?
+%XWEVOSS   00 00 00 E THE WRONG NAME
+*THE AUDITORS NOTE THAT YOUR SUSPECT IS DEAD.
+
+ They have it on file. They thank you for your interest, and suggest some time
+ off. In the corner booth of the Copper Kettle, Edda Voss reads your report
+ twice and orders another dreadful coffee.
+
+=She left you a trail. It led away from her.
+%XWSELF    00 00 00 E A FULL CONFESSION
+*YOU HAVE REPORTED YOURSELF.
+
+ The auditors have never seen this before. They are very courteous. They look
+ you up, and find that you are deceased, and close the file.
+
+ Ray Thale sends a wreath. It says WITH DEEPEST SYMPATHY ON RECIEPT OF YOUR
+ NEWS.
+
+=It is a kind gesture, but it was not you.
+%XWRONG    00 00 00 E THE WRONG NAME
+*IT WAS NOT THEM.
+
+ They say so, and they can show it, and it takes about a quarter of an hour.
+ After that nobody wants to hear the rest of your report.
+
+ "Night shift," says Ray Thale, shaking his head. "It gets to people. This is
+ exactly why I want to turn the lights out."
+
+=Follow the telephone line. The log, the table, the directory.
+%XLATE     00 00 00 E 03:11
+*LMC311 STARTS.
+
+ It takes about a minute. It reads one card.
+
+ At 03:12 your terminal goes blank, and then says:
+
+!        SIGN-ON REVOKED.  HOLDER DECEASED.
+
+ The telephone gives you no dial tone. The printer prints one line and stops.
+ On the way out the reader shows you a red light, though Gil lets you go. It is
+ only the way in that is closed.
+
+ Across the street, in the corner booth of an all-night diner, a woman in her
+ sixties looks up, sees your face, and moves over to make room.
+
+~        "You're late," says Edda Voss.
+%XQUIET    00 00 00 E SIX O'CLOCK
+*THE DAY SHIFT COMES IN.
+
+ LMC311 never ran. You are, in every sense that matters to the computer,
+ alive.
+
+ But the day shift finds a line down and a protected job on hold, and nothing
+ on paper to say why. Ray Thale puts the line back himself. He thanks you for
+ your enthusiasm, and lets you go.
+
+ He runs the job the following Thursday. It is only a job. Nobody looked at
+ it.
+
+=You stopped it. Nobody can know that unless somebody files a report.

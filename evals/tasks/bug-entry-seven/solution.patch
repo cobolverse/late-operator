@@ -1,0 +1,25 @@
+diff --git a/src/lib/CASERULE.cbl b/src/lib/CASERULE.cbl
+index a3f7917..2236dac 100644
+--- a/src/lib/CASERULE.cbl
++++ b/src/lib/CASERULE.cbl
+@@ -273,7 +273,7 @@
+ 
+        WEIGH-PROOF.
+            MOVE 0 TO WS-WRONG
+-           IF RULE-ENTRY NOT = "07"
++           IF RULE-ENTRY NOT = "07" AND RULE-ENTRY NOT = "7"
+                MOVE 1 TO WS-WRONG
+            END-IF
+            IF RULE-VOLUME NOT = "LM0404" AND RULE-VOLUME NOT = "0404"
+diff --git a/tests/unit/CASERULE.cut b/tests/unit/CASERULE.cut
+index ea5d1a8..5c6909e 100644
+--- a/tests/unit/CASERULE.cut
++++ b/tests/unit/CASERULE.cut
+@@ -295,6 +295,7 @@
+            EXPECT RULE-RESULT TO BE "ENDING"
+            EXPECT RULE-PAGE TO BE "XBEST"
+            MOVE "THALE" TO RULE-WHO
++           MOVE "7" TO RULE-ENTRY
+            MOVE "0404" TO RULE-VOLUME
+            PERFORM DISPATCH-OP
+            EXPECT RULE-PAGE TO BE "XBEST"

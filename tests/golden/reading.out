@@ -1,0 +1,1050 @@
+---- (start)
+ LARKSPUR MUTUAL LIFE                                                     23:00
+ ------------------------------------------------------------------------------
+
+                                     THE
+
+                           L       AAA   TTTTT  EEEEE
+                           L      A   A    T    E
+                           L      AAAAA    T    EEEE
+                           L      A   A    T    E
+                           LLLLL  A   A    T    EEEEE
+
+              OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+             O   O  P   P  E      R   R  A   A    T    O   O  R   R
+             O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+             O   O  P      E      R  R   A   A    T    O   O  R  R
+              OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+                  A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+
+
+
+ ENTER=SIGN ON
+---- O'Brien
+ NIGHT SHIFT                                                OBRIEN        23:00
+ ------------------------------------------------------------------------------
+
+ Thursday, November 6, 1986.  11:00 PM.  Sub-basement B2.
+
+ The machine room of Larkspur Mutual Life is sixty-one degrees and never
+ dark. It belongs to the computer. Every night one operator keeps it company.
+
+ For nineteen years that was Edda Voss. She never missed a shift. Then, a
+ week ago, she did not come in, and nobody upstairs seemed to wonder why.
+
+ On Monday you were sent down to cover for her. Her cardigan is still on the
+ chair. Her mug is still on the console. Tonight, for the first time, there
+ is a message waiting on the screen, and it is not addressed to anyone else.
+
+ You have until 03:11. You do not know that yet.
+
+ Press ENTER to go on. ENTER always turns the page.
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            OBRIEN        23:00
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF1
+ HOW THIS TERMINAL WORKS                                    OBRIEN        23:00
+ ------------------------------------------------------------------------------
+
+ A 3270 does nothing until you press a key that means something.
+
+ ENTER   send what you typed. With nothing typed, turn the page or go back.
+ PF3     back to where you were.
+ PF7     page up.          PF8   page down.
+ PF1     this page.        PF12  start the night again.
+
+ Pick things by number. Where a line asks for a policy, a tape or a phone
+ number, type that instead.
+
+ The clock only moves when you do something for the first time.
+ Reading takes minutes. So do phone calls and tapes. Looking at something
+ again is free, and your notes are free.
+
+ Everything you need is written down somewhere in this building.
+
+   1  I am stuck. Give me a nudge.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ MASTER TERMINAL                                            OBRIEN        23:00
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ LIBRARY                                                    OBRIEN        23:00
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 4
+ SYS9.DIALBACK.LOG                                          OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF8
+ SYS9.DIALBACK.LOG                                          OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+ THIS IS THE END.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF8
+ SYS9.DIALBACK.LOG                                          OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+ THIS IS THE END.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF7
+ SYS9.DIALBACK.LOG                                          OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+ THIS IS THE TOP.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF7
+ SYS9.DIALBACK.LOG                                          OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+ THIS IS THE TOP.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 4
+ SYS9.DIALBACK.LOG                                          OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ HOW IT WORKS
+ A caller cannot simply dial in. The caller types an entry number and hangs
+ up. The machine then calls the number on file for that entry. Whoever is on
+ the line is at that telephone, and nowhere else.
+
+ DATE       LINE    ENTRY   CONNECT   DROP
+ 10/03/86   DIAL2   07      03:02     03:19
+ 10/08/86   DIAL2   04      21:10     22:45
+ 10/14/86   DIAL1   02      09:00     09:41
+ 10/17/86   DIAL2   07      02:58     03:16
+ 10/22/86   DIAL2   04      20:15     20:58
+ 10/31/86   DIAL2   07      03:04     03:22
+ 11/06/86   DIAL2   07      22:41     STILL CONNECTED
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ LIBRARY                                                    OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =2
+ LIBRARY                                                    OBRIEN        23:05
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 3
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THE THREE NIGHTS JOB LMC311 HAS RUN                 (requested by EVOSS)
+
+ NIGHT OF OCTOBER 2-3          IN      OUT
+ PIKE  C                       08:29   17:05
+ THALE  R                      08:50   17:31
+ TANDY  M                      08:58   18:00
+ VOSS  E                       22:50   07:04
+ ACHTERBERG  D                 23:31   04:10
+
+ NIGHT OF OCTOBER 16-17        IN      OUT
+ PIKE  C                       08:30   17:05
+ THALE  R                      08:52   17:29
+ VOSS  E                       22:50   07:02
+ TANDY  M                      22:58   03:40     (vault inventory)
+ ACHTERBERG  D                 23:28   04:05
+
+ NIGHT OF OCTOBER 30-31        IN      OUT
+ PIKE  C                       08:31   17:05
+                                                                   PAGE 1 OF 2
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF8
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THALE  R                      08:47   17:30
+ TANDY  M                      08:58   18:01
+ VOSS  E                       22:50   04:02     (did not return)
+ ACHTERBERG  D                 23:40   04:30
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                   PAGE 2 OF 2
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF8
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THALE  R                      08:47   17:30
+ TANDY  M                      08:58   18:01
+ VOSS  E                       22:50   04:02     (did not return)
+ ACHTERBERG  D                 23:40   04:30
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ THIS IS THE END.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF7
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THE THREE NIGHTS JOB LMC311 HAS RUN                 (requested by EVOSS)
+
+ NIGHT OF OCTOBER 2-3          IN      OUT
+ PIKE  C                       08:29   17:05
+ THALE  R                      08:50   17:31
+ TANDY  M                      08:58   18:00
+ VOSS  E                       22:50   07:04
+ ACHTERBERG  D                 23:31   04:10
+
+ NIGHT OF OCTOBER 16-17        IN      OUT
+ PIKE  C                       08:30   17:05
+ THALE  R                      08:52   17:29
+ VOSS  E                       22:50   07:02
+ TANDY  M                      22:58   03:40     (vault inventory)
+ ACHTERBERG  D                 23:28   04:05
+
+ NIGHT OF OCTOBER 30-31        IN      OUT
+ PIKE  C                       08:31   17:05
+                                                                   PAGE 1 OF 2
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF7
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THE THREE NIGHTS JOB LMC311 HAS RUN                 (requested by EVOSS)
+
+ NIGHT OF OCTOBER 2-3          IN      OUT
+ PIKE  C                       08:29   17:05
+ THALE  R                      08:50   17:31
+ TANDY  M                      08:58   18:00
+ VOSS  E                       22:50   07:04
+ ACHTERBERG  D                 23:31   04:10
+
+ NIGHT OF OCTOBER 16-17        IN      OUT
+ PIKE  C                       08:30   17:05
+ THALE  R                      08:52   17:29
+ VOSS  E                       22:50   07:02
+ TANDY  M                      22:58   03:40     (vault inventory)
+ ACHTERBERG  D                 23:28   04:05
+
+ NIGHT OF OCTOBER 30-31        IN      OUT
+ PIKE  C                       08:31   17:05
+ THIS IS THE TOP.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THALE  R                      08:47   17:30
+ TANDY  M                      08:58   18:01
+ VOSS  E                       22:50   04:02     (did not return)
+ ACHTERBERG  D                 23:40   04:30
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                   PAGE 2 OF 2
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ SECURITY.BADGE.LOG                                         OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ THALE  R                      08:47   17:30
+ TANDY  M                      08:58   18:01
+ VOSS  E                       22:50   04:02     (did not return)
+ ACHTERBERG  D                 23:40   04:30
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ LIBRARY                                                    OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ DATA SETS THIS TERMINAL MAY READ
+
+   1  PROD.OPERATOR.GUIDE       What to type at the console
+   2  PROD.TELEPHONE.LIST       Staff directory, and coffee
+   3  SECURITY.BADGE.LOG        Who was in the building, three nights
+   4  SYS9.DIALBACK.LOG         Calls on the dial-up lines
+   5  SYS9.DIALBACK.TABLE       Who the dial-up lines may call
+   6  PROD.CLAIMS.PENDING       Claims waiting for tonight's run
+   7  PROD.SOURCE(LMDEATH)      The death claims program
+   8  EVOSS.NOTES               ?
+   9  SYS9.CARD.CODES           Letters as the machine writes them
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+ TYPE A NUMBER, THEN ENTER.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =9
+ YOUR NOTES                                                 OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ What you have found so far.
+
+ Nothing yet. You have been here four nights and nobody has explained much.
+ Achterberg was in the building all three nights. Pike and Thale were not.
+ The three nights LMC311 ran, DIAL2 was open to dial-back entry 07.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF1
+ HOW THIS TERMINAL WORKS                                    OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ A 3270 does nothing until you press a key that means something.
+
+ ENTER   send what you typed. With nothing typed, turn the page or go back.
+ PF3     back to where you were.
+ PF7     page up.          PF8   page down.
+ PF1     this page.        PF12  start the night again.
+
+ Pick things by number. Where a line asks for a policy, a tape or a phone
+ number, type that instead.
+
+ The clock only moves when you do something for the first time.
+ Reading takes minutes. So do phone calls and tapes. Looking at something
+ again is free, and your notes are free.
+
+ Everything you need is written down somewhere in this building.
+
+   1  I am stuck. Give me a nudge.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ A NUDGE                                                    OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ Somebody left a message for whoever sits in this chair. Start with the mail.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ HOW THIS TERMINAL WORKS                                    OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ A 3270 does nothing until you press a key that means something.
+
+ ENTER   send what you typed. With nothing typed, turn the page or go back.
+ PF3     back to where you were.
+ PF7     page up.          PF8   page down.
+ PF1     this page.        PF12  start the night again.
+
+ Pick things by number. Where a line asks for a policy, a tape or a phone
+ number, type that instead.
+
+ The clock only moves when you do something for the first time.
+ Reading takes minutes. So do phone calls and tapes. Looking at something
+ again is free, and your notes are free.
+
+ Everything you need is written down somewhere in this building.
+
+   1  I am stuck. Give me a nudge.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ YOUR NOTES                                                 OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ What you have found so far.
+
+ Nothing yet. You have been here four nights and nobody has explained much.
+ Achterberg was in the building all three nights. Pike and Thale were not.
+ The three nights LMC311 ran, DIAL2 was open to dial-back entry 07.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =5
+ POLICIES                                                   OBRIEN        23:10
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- MERROW
+ POLICY 2290416                                             OBRIEN        23:13
+ ------------------------------------------------------------------------------
+
+ POLICY 2290416     MERROW, AGNES         WHOLE LIFE, ISSUED 1931
+
+ STATUS             DECEASED
+ DATE OF DEATH      10/17/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $54,500.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/17/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+ TELEPHONE          555-0188
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ POLICIES                                                   OBRIEN        23:13
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2290416
+ POLICY 2290416                                             OBRIEN        23:13
+ ------------------------------------------------------------------------------
+
+ POLICY 2290416     MERROW, AGNES         WHOLE LIFE, ISSUED 1931
+
+ STATUS             DECEASED
+ DATE OF DEATH      10/17/86
+ CERTIFICATE        NOT ON FILE
+ AMOUNT PAID        $54,500.00
+ PAID TO            NORTHWAY TRUST
+ APPROVED BY        CPIKE
+ CLOSED             10/17/86 03:11 BY JOB LMC311
+ LETTER TO FAMILY   NO
+ TELEPHONE          555-0188
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF3
+ POLICIES                                                   OBRIEN        23:13
+ ------------------------------------------------------------------------------
+
+ POLICY MASTER FILE INQUIRY
+
+ Type a last name or a seven-digit policy number, and press ENTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =1
+ MAIL                                                       OBRIEN        23:13
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ MAIL FROM R THALE, NOVEMBER 3                              OBRIEN        23:16
+ ------------------------------------------------------------------------------
+
+ OBRIEN,
+
+ Good to have you on nights. I asked for you by name.
+
+ There is nothing to it. The batch runs itself these days. If a job you do
+ not know goes by, let it go by: we are testing the new scheduler and I do
+ not want anybody helping it.
+
+ You will recieve your permanent badge on Friday. Until then the guard has
+ your name on a list.
+
+ If anything puzzles you, call me, day or night. I am no use on the technical
+ side, I could not read a COBOL program to save my life, but I know who to
+ ask.
+
+                                                  Ray Thale
+                                                  Director, Operations
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 3
+ MAIL FROM R THALE, NOVEMBER 3                              OBRIEN        23:16
+ ------------------------------------------------------------------------------
+
+ OBRIEN,
+
+ Good to have you on nights. I asked for you by name.
+
+ There is nothing to it. The batch runs itself these days. If a job you do
+ not know goes by, let it go by: we are testing the new scheduler and I do
+ not want anybody helping it.
+
+ You will recieve your permanent badge on Friday. Until then the guard has
+ your name on a list.
+
+ If anything puzzles you, call me, day or night. I am no use on the technical
+ side, I could not read a COBOL program to save my life, but I know who to
+ ask.
+
+                                                  Ray Thale
+                                                  Director, Operations
+
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 4
+ MAIL FROM R THALE, NOVEMBER 3                              OBRIEN        23:16
+ ------------------------------------------------------------------------------
+
+ OBRIEN,
+
+ Good to have you on nights. I asked for you by name.
+
+ There is nothing to it. The batch runs itself these days. If a job you do
+ not know goes by, let it go by: we are testing the new scheduler and I do
+ not want anybody helping it.
+
+ You will recieve your permanent badge on Friday. Until then the guard has
+ your name on a list.
+
+ If anything puzzles you, call me, day or night. I am no use on the technical
+ side, I could not read a COBOL program to save my life, but I know who to
+ ask.
+
+                                                  Ray Thale
+                                                  Director, Operations
+
+ NOTHING TO TYPE HERE. ENTER GOES ON.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =
+ MASTER TERMINAL                                            OBRIEN        23:16
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+ THAT IS NOT ONE OF THE NUMBERS.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =0
+ MASTER TERMINAL                                            OBRIEN        23:16
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+ THAT IS NOT ONE OF THE NUMBERS.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =77
+ MASTER TERMINAL                                            OBRIEN        23:16
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+ THAT IS NOT ONE OF THE NUMBERS.
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN

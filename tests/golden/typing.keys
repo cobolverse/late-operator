@@ -1,0 +1,35 @@
+# TC-TERM-005 TC-TERM-006 TC-TERM-007: what is not on a menu, not a tape,
+# not a number, not a policy; a blank name; HTML and quotes are just text.
+ENTER
+12345
+<b>x</b> & "y"
+ENTER
+0
+99
+fern
+=4
+LM9999
+MENU
+XBEST
+=5
+XBEST
+GOBACK
+9999999
+=6
+911
+555-9999
+555 0100
+=7
+MENU
+SING
+C LMC311
+D A
+=7
+V DIAL7,OFFLINE
+H LMPAY01
+V DIAL1,OFFLINE
+A LMC311
+V DIAL2,ONLINE
+=8
+thale
+butler | 07 | LM0404

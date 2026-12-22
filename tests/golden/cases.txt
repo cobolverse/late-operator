@@ -1,0 +1,16 @@
+# Which spec cases (specs/implemented/terminal/TEST-CASES.md) each golden
+# test proves. make check-specs reads this file.
+solve            TC-TERM-001
+reading          TC-TERM-002
+reading          TC-TERM-003
+reading          TC-TERM-004
+typing           TC-TERM-005
+typing           TC-TERM-006
+typing           TC-TERM-007
+late             TC-TERM-008
+late             TC-TERM-009
+quiet            TC-TERM-009
+second-thoughts  TC-TERM-009
+restart          TC-TERM-010
+end-*            TC-TERM-011
+bad-save         TC-TERM-012

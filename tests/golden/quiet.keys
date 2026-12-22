@@ -1,0 +1,30 @@
+# TC-TERM-009: the job is held and nobody is told. The day shift comes in at
+# 06:00.
+Mercer
+ENTER
+=7
+v dial2,offline
+h lmc311
+wait
+wait
+PF3
+wait
+wait
+wait
+PF3
+wait
+wait
+wait
+PF3
+wait
+wait
+wait
+wait
+wait
+wait
+PF3
+=1
+PF1
+PF3
+PF12
+2

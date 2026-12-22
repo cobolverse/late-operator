@@ -1,0 +1,30 @@
+      *> Hidden test for the bug-entry-seven eval.
+       TESTSUITE "HIDDEN: entry 7 is entry 07"
+       PROGRAM "../../src/lib/CASERULE.cbl"
+
+       BEFORE-EACH
+           MOVE SPACES TO RULE-REC
+           MOVE SPACES TO GAME-REC
+           MOVE 0 TO GAME-CLOCK
+           MOVE 0 TO GAME-UNDONE
+           MOVE 0 TO GAME-EVENTS
+           MOVE "0" TO GAME-FLAG(13)
+           MOVE "0" TO GAME-FLAG(14)
+           MOVE "0" TO GAME-FLAG(15)
+           MOVE "REPORT" TO RULE-OP
+           MOVE "RTHALE" TO RULE-WHO
+           MOVE "LM0404" TO RULE-VOLUME
+
+       TESTCASE "TC-RULE-021 7 earns the best ending"
+           MOVE "7" TO RULE-ENTRY
+           MOVE "1" TO GAME-FLAG(14)
+           PERFORM DISPATCH-OP
+           EXPECT RULE-PAGE TO BE "XBEST"
+
+       TESTCASE "TC-RULE-023 70 and 17 are still wrong"
+           MOVE "70" TO RULE-ENTRY
+           PERFORM DISPATCH-OP
+           EXPECT RULE-PAGE TO BE "XPARTIAL"
+           MOVE "17" TO RULE-ENTRY
+           PERFORM DISPATCH-OP
+           EXPECT RULE-PAGE TO BE "XPARTIAL"

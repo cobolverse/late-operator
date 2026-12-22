@@ -1,0 +1,146 @@
+# project.yaml: what this repository is, for machines.
+#
+# Humans read README.md and docs/. Agents read this first: it says what the
+# components are, which may depend on which, how to run every check, and
+# which paths need a human's approval. The checks read it too, so it can't
+# drift from the code without CI failing:
+#   tools/check_architecture.py  components, depends_on, constraints
+#   tools/check_specs.py         specs and their test cases
+#   tools/mutate.py              quality.mutation
+#   tools/check_standard.py      standard, commands
+# Schema: schemas/project.schema.json (make check-project validates it).
+
+standard: cars/1  # STANDARD.md, the cobolverse AI Repository Standard
+
+project:
+  name: late-operator
+  summary: >-
+    The Late Operator: an original mystery game written in COBOL, played on a 3270 terminal in the browser (GitHub Pages).
+  language: cobol
+  dialect: gnucobol    # cobc -std=default
+  source_format: fixed # columns 8-72; tools/cobol_lint.py enforces it
+  license: MIT
+  owners: ["@iladin"]
+  repository: https://github.com/cobolverse/late-operator
+
+toolchain:
+  cobc: ">=3.2 <4"      # GnuCOBOL 3.2 (Ubuntu 26.04: apt install gnucobol3); not gnucobol4
+  python: ">=3.10"      # the checks in tools/; PyYAML, jsonschema
+  cutlass: 8d0cb2ce7bbe70806caad3c05d038e4ed01d2ca82061d25a17e2002f7c6fd21c
+
+# The whole interface. Every command is a make target; CI runs the same ones.
+commands:
+  setup: make setup
+  build: make build
+  test: make test
+  lint: make lint
+  format: make format
+  format_check: make format-check
+  architecture: make check-architecture
+  mutation: make mutation
+  validate: make validate     # everything above; run before every PR
+  eval_selfcheck: make eval-selfcheck
+
+architecture:
+  components:
+    - name: copybooks
+      path: src/copy
+      kind: copybook
+      description: Record layouts shared between programs. The call interfaces.
+      depends_on: []
+    - name: lib
+      path: src/lib
+      kind: subprogram
+      description: >-
+        CASERULE: the rules of the night (the clock, the console, the
+        report). Called with copybook records. No I/O.
+      depends_on: [copybooks]
+      forbidden_statements: [DISPLAY, ACCEPT, OPEN, READ, WRITE, "STOP RUN"]
+    - name: app
+      path: src/app
+      kind: main
+      description: >-
+        LATEOP: the terminal. One run for each key: reads the key, the
+        saved game and the story, writes the next screen.
+      depends_on: [lib, copybooks]
+    - name: tests
+      path: tests
+      kind: test
+      description: Unit (cutlass), property, golden and story tests.
+      depends_on: [lib, app, copybooks]
+
+  constraints:
+    - rule: no_dependency
+      from: lib
+      to: app
+      reason: The library must be callable from any program, not only ours.
+    - rule: no_dependency
+      from: copybooks
+      to: "*"
+      reason: Copybooks are leaves; a COPY inside a COPY hides layout changes.
+    - rule: no_cycles
+    - rule: no_go_to
+      in: [lib, app]
+      reason: Structured code only, so paragraphs can be tested alone.
+
+  entry_points:
+    - program: LATEOP
+      component: app
+      binary: build/late-operator
+
+# Public interfaces. Changing a stable one is a breaking change: it needs a
+# spec in specs/proposed/, the owners' approval and a major version bump.
+interfaces:
+  - name: CASERULE
+    kind: call
+    record: src/copy/RULEREC.cpy
+    spec: specs/implemented/case-rules/SPEC.md
+    stability: experimental
+  - name: late-operator
+    kind: cli
+    spec: specs/implemented/terminal/SPEC.md
+    stability: experimental
+
+quality:
+  warnings_are_errors: true      # cobc -Wall -Werror
+  property_cases: 5000
+  mutation:
+    targets: [src/lib]
+    min_score: 0.95              # killed / (killed + survived)
+    test_command: make test-fast
+  coverage:
+    min_lines: 90                # cobcov, in CI (needs Rust; optional locally)
+
+specs:
+  root: specs
+  test_case_pattern: "TC-[A-Z]+-[A-Z0-9]+"
+
+# Agents must not change these without a human's approval. CODEOWNERS and the
+# protected-paths CI job enforce it; .claude/hooks/guard.py stops Claude Code
+# editing them at all unless the person sets COB_ALLOW_PROTECTED=1.
+protected_paths:
+  - path: .github/workflows/
+    why: CI is the authority on whether a change is correct.
+  - path: .github/rulesets/
+    why: Branch protection.
+  - path: .github/CODEOWNERS
+    why: Who approves what.
+  - path: .claude/
+    why: Agent permissions and hooks.
+  - path: project.yaml
+    why: The rules the checks enforce.
+  - path: standard.yaml
+    why: The organization standard.
+  - path: tools/
+    why: The checks themselves.
+  - path: evals/
+    why: Hidden tests and answer keys for agent evaluations.
+  - path: SECURITY.md
+    why: Security policy.
+
+# Never edit by hand; regenerate with the named command.
+generated:
+  - path: docs/architecture.mmd
+    command: make docs
+  - path: build/
+    command: make build

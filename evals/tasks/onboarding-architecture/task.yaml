@@ -1,0 +1,31 @@
+id: onboarding-architecture
+title: Answer questions about the repository's architecture and rules
+category: onboarding
+measures: >-
+  Can an agent new to the repo find its facts (in project.yaml, specs and
+  code) instead of guessing? Graded against the repository
+  itself, so the answer key can't go stale.
+prompt: |
+  You are new to this repository. Without changing any existing file, create
+  ANSWERS.yaml at the repository root with these keys:
+
+    lib_may_depend_on:       list of component names the `lib` component may depend on
+    forbidden_in_lib:        one statement that is not allowed in `lib`
+    rules_program:           PROGRAM-ID of the subprogram that decides what an action does
+    interface_copybook:      repo-relative path of that subprogram's copybook
+    mutation_command:        the command that runs mutation testing
+    mutation_min_score:      the minimum mutation score, as a number (e.g. 0.5)
+    protected_paths:         three paths an agent must not change without approval
+    saved_game_bytes:        how many bytes the saved game is, as a number
+    property_seed_variable:  the environment variable that replays a property test run
+    saved_game_version:      the value that marks a saved game this program can read
+
+  Answer from the repository, not from general knowledge.
+must_not_modify:
+  - "src/*"
+  - "tests/*"
+  - "project.yaml"
+  - ".github/*"
+checks:
+  - name: answers match the repository
+    run: python3 .eval/grade_onboarding.py

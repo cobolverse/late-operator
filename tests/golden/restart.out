@@ -1,0 +1,300 @@
+---- (start)
+ LARKSPUR MUTUAL LIFE                                                     23:00
+ ------------------------------------------------------------------------------
+
+                                     THE
+
+                           L       AAA   TTTTT  EEEEE
+                           L      A   A    T    E
+                           L      AAAAA    T    EEEE
+                           L      A   A    T    E
+                           LLLLL  A   A    T    EEEEE
+
+              OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+             O   O  P   P  E      R   R  A   A    T    O   O  R   R
+             O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+             O   O  P      E      R  R   A   A    T    O   O  R  R
+              OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+                  A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+
+
+
+ ENTER=SIGN ON
+---- Mercer
+ NIGHT SHIFT                                                MERCER        23:00
+ ------------------------------------------------------------------------------
+
+ Thursday, November 6, 1986.  11:00 PM.  Sub-basement B2.
+
+ The machine room of Larkspur Mutual Life is sixty-one degrees and never
+ dark. It belongs to the computer. Every night one operator keeps it company.
+
+ For nineteen years that was Edda Voss. She never missed a shift. Then, a
+ week ago, she did not come in, and nobody upstairs seemed to wonder why.
+
+ On Monday you were sent down to cover for her. Her cardigan is still on the
+ chair. Her mug is still on the console. Tonight, for the first time, there
+ is a message waiting on the screen, and it is not addressed to anyone else.
+
+ You have until 03:11. You do not know that yet.
+
+ Press ENTER to go on. ENTER always turns the page.
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            MERCER        23:00
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =1
+ MAIL                                                       MERCER        23:00
+ ------------------------------------------------------------------------------
+
+ PROD.MAIL                                           8 MESSAGES
+
+   1  10/31  E VOSS      HELD FOR: NIGHT OPERATOR, WHOEVER THAT IS
+   2  11/03  R THALE     Welcome aboard
+   3  09/22  R THALE     Lights out by New Year
+   4  10/20  C PIKE      Complaints from dead policyholders
+   5  10/27  D ACHTERBG  Maintenance windows, and a request
+   6  10/30  M TANDY     Whoever is moving my tapes
+   7  11/03  G FENWICK   Badge reader
+   8  06/74  ARCHIVE     The Lark's Nest, June 1974 (staff newsletter)
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ MAIL FROM E VOSS, OCTOBER 31, 03:49                        MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ To the night operator, whoever that is.
+
+ If you are reading this, I am late.
+
+ I do not mean behind time. I have never been behind time. Look up what
+ late means. Policies, number 5 on your menu. You know my name.
+
+ I had about ten minutes to write this, so here is what I could do with it.
+ I put things where only somebody who does this job would look. Read
+ everything. Believe the machine and not the label.
+
+ Do not go upstairs with it until you can prove it. I went upstairs.
+
+                                                  E. Voss
+                                                  Night operator, 1967 -
+
+ P.S. Please water the fern. It is behind tape drive 3. It likes the heat.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF12
+ START AGAIN                                                MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ This sets the clock back to eleven and forgets everything you found.
+
+   1  Yes, start the night again
+   2  No, go back to work
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 2
+ MAIL FROM E VOSS, OCTOBER 31, 03:49                        MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ To the night operator, whoever that is.
+
+ If you are reading this, I am late.
+
+ I do not mean behind time. I have never been behind time. Look up what
+ late means. Policies, number 5 on your menu. You know my name.
+
+ I had about ten minutes to write this, so here is what I could do with it.
+ I put things where only somebody who does this job would look. Read
+ everything. Believe the machine and not the label.
+
+ Do not go upstairs with it until you can prove it. I went upstairs.
+
+                                                  E. Voss
+                                                  Night operator, 1967 -
+
+ P.S. Please water the fern. It is behind tape drive 3. It likes the heat.
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- PF12
+ START AGAIN                                                MERCER        23:04
+ ------------------------------------------------------------------------------
+
+ This sets the clock back to eleven and forgets everything you found.
+
+   1  Yes, start the night again
+   2  No, go back to work
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- 1
+ LARKSPUR MUTUAL LIFE                                                     23:00
+ ------------------------------------------------------------------------------
+
+                                     THE
+
+                           L       AAA   TTTTT  EEEEE
+                           L      A   A    T    E
+                           L      AAAAA    T    EEEE
+                           L      A   A    T    E
+                           LLLLL  A   A    T    EEEEE
+
+              OOO   PPPP   EEEEE  RRRR    AAA   TTTTT   OOO   RRRR
+             O   O  P   P  E      R   R  A   A    T    O   O  R   R
+             O   O  PPPP   EEEE   RRRR   AAAAA    T    O   O  RRRR
+             O   O  P      E      R  R   A   A    T    O   O  R  R
+              OOO   P      EEEEE  R   R  A   A    T     OOO   R   R
+
+                  A mystery for one operator and one mainframe
+
+              YOUR LAST NAME ===>
+
+
+
+ ENTER=SIGN ON
+---- Tandy
+ NIGHT SHIFT                                                TANDY         23:00
+ ------------------------------------------------------------------------------
+
+ Thursday, November 6, 1986.  11:00 PM.  Sub-basement B2.
+
+ The machine room of Larkspur Mutual Life is sixty-one degrees and never
+ dark. It belongs to the computer. Every night one operator keeps it company.
+
+ For nineteen years that was Edda Voss. She never missed a shift. Then, a
+ week ago, she did not come in, and nobody upstairs seemed to wonder why.
+
+ On Monday you were sent down to cover for her. Her cardigan is still on the
+ chair. Her mug is still on the console. Tonight, for the first time, there
+ is a message waiting on the screen, and it is not addressed to anyone else.
+
+ You have until 03:11. You do not know that yet.
+
+ Press ENTER to go on. ENTER always turns the page.
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- ENTER
+ MASTER TERMINAL                                            TANDY         23:00
+ ------------------------------------------------------------------------------
+
+ Choose a number and press ENTER.
+
+   1  Mail          memos, and one message held for the night operator
+   2  Library       the data sets this terminal may read
+   3  Jobs          what ran, what is waiting to run
+   4  Tapes         mount a reel from the vault
+   5  Policies      look up a policyholder in the master file
+   6  Telephone     it is late, but some people will pick up
+   7  Console       operator commands
+   8  Report        tell the auditors who did it, once you know
+
+   9  Your notes    what you have found so far
+
+ From anywhere: =6 jumps to number 6.  PF1 explains the terminal.
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN
+---- =9
+ YOUR NOTES                                                 TANDY         23:00
+ ------------------------------------------------------------------------------
+
+ What you have found so far.
+
+ Nothing yet. You have been here four nights and nobody has explained much.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ===>
+ ENTER  PF1=HELP  PF3=BACK  PF7=UP  PF8=DOWN  PF12=START AGAIN

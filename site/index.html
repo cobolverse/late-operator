@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Late Operator: a mainframe mystery in COBOL</title>
+<meta name="description" content="Night shift, 1986. The last operator vanished, and the computer says she is dead. An original mystery, written in COBOL and played on a 3270 terminal.">
+<meta property="og:title" content="The Late Operator">
+<meta property="og:description" content="Night shift, 1986. The last operator vanished, and the computer says she is dead. A mystery written in COBOL, played on a 3270 terminal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cobolverse.github.io/late-operator/">
+<meta property="og:image" content="https://cobolverse.github.io/late-operator/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#060b0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23060b0a'/><text x='2' y='12' font-family='monospace' font-size='11' font-weight='bold' fill='%2352ff9a'>LO</text></svg>">
+<link rel="preload" href="fonts/3270.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="room" aria-hidden="true"></canvas>
+
+<main>
+  <h1 class="unseen">The Late Operator</h1>
+  <section class="terminal" aria-label="3270 terminal">
+    <div class="glass">
+      <form id="screen" autocomplete="off" spellcheck="false">
+        <div id="rows"></div>
+        <div id="fields"></div>
+      </form>
+      <div class="status" id="status"><span>4A</span><span id="wait"></span><span id="where"></span></div>
+    </div>
+    <div class="keys" id="keys">
+      <button type="button" data-key="PF1">PF1 <small>help</small></button>
+      <button type="button" data-key="PF3">PF3 <small>back</small></button>
+      <button type="button" data-key="PF7">PF7 <small>up</small></button>
+      <button type="button" data-key="PF8">PF8 <small>down</small></button>
+      <button type="button" data-key="PF12">PF12 <small>start again</small></button>
+      <button type="button" id="sound" aria-pressed="false">Sound <small>off</small></button>
+      <button type="button" data-key="ENTER" class="enter">ENTER</button>
+    </div>
+  </section>
+  <p class="sideways">Eighty columns fit best with your phone on its side.</p>
+  <p id="announce" class="unseen" role="status"></p>
+</main>
+
+<footer>
+  <p><strong>The Late Operator</strong> is written in COBOL. Each key you press starts the program afresh: it reads one
+  deck of cards, answers with one screen and ends, as CICS programs do.
+  <a href="https://github.com/cobolverse/cobol2rust">cobol2rust</a> turns it into WebAssembly, and
+  <a href="https://github.com/cobolverse/cobgl">cobgl</a> draws the room from <a href="cob/ROOM.cob">more COBOL</a>.</p>
+  <p><a href="https://github.com/cobolverse/late-operator">Source (it spoils the ending)</a> ·
+  <a href="https://cobolverse.github.io/">cobolverse</a></p>
+</footer>
+<noscript><p class="noscript">The terminal needs JavaScript and WebAssembly.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

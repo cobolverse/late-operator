@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-28
+
 ### Added
 
 - The Late Operator, a complete game: `story/case.txt`, `LATEOP` (the
